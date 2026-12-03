@@ -1,0 +1,225 @@
+{
+  "schema_version": 1,
+  "last_scan_at": "2026-12-02T22:24:46.881243-03:00",
+  "total_in_ledger": 3,
+  "scoring": {
+    "fit": 30,
+    "profitability": 25,
+    "competitiveness": 20,
+    "strategic": 15,
+    "deadlines": 10
+  },
+  "pilot": {
+    "days": 30,
+    "timezone": "America/Montevideo",
+    "research_time": "09:00",
+    "delivery_time": "09:15",
+    "max_daily_alerts": 3
+  },
+  "sources": [
+    {
+      "id": "arce",
+      "name": "Compras Estatales / ARCE",
+      "url": "https://www.comprasestatales.gub.uy/consultas/buscar",
+      "coverage": "partial",
+      "access_note": "Verificar pliego y RUPE, cuya finalización no está confirmada"
+    },
+    {
+      "id": "ungm",
+      "name": "UN Global Marketplace",
+      "url": "https://www.ungm.org/Public/Notice",
+      "coverage": "partial",
+      "access_note": "El aviso de ejemplo está vencido: sirve solo para verificar el portal. No importarlo como lead abierto. Pro/TAS no activado; API no configurada. Verificar autorización y términos; no tratar como dataset abierto."
+    },
+    {
+      "id": "idb_corporate",
+      "name": "BID — Compras corporativas",
+      "url": "https://iadb.org/en/how-we-can-work-together/procurement/corporate-procurement/corporate-procurement-opportunities",
+      "coverage": "partial",
+      "access_note": "La página exige Supplier Registration Form para responder; no registrar al estudio automáticamente"
+    },
+    {
+      "id": "idb_projects",
+      "name": "BID — proyectos y BEO",
+      "url": "https://www.iadb.org/en/how-we-can-work-together/procurement/procurement-projects/procurement-notices",
+      "coverage": "not_checked",
+      "access_note": "Separado de BEO y compras corporativas. Dataset histórico hasta 2025 no equivale a feed vigente. Verificar acceso en cada corrida."
+    },
+    {
+      "id": "world_bank",
+      "name": "Banco Mundial — Business Opportunities",
+      "url": "https://projects.worldbank.org/en/projects-operations/opportunities",
+      "coverage": "not_checked",
+      "access_note": "Comprador suele ser ejecutor local, no el Banco Mundial. Plazo se rige por lugar y pliego; verificar países/proveedores y alcance presencial"
+    },
+    {
+      "id": "acau",
+      "name": "ACAU",
+      "url": "https://www.acau.gub.uy/",
+      "coverage": "not_checked",
+      "access_note": "Separar fondos/IP y apoyos de contratos de servicios. No asumir que convocatorias 2026 siguen abiertas."
+    },
+    {
+      "id": "anii",
+      "name": "ANII — Calendario",
+      "url": "https://anii.org.uy/apoyos/calendario",
+      "coverage": "not_checked",
+      "access_note": "Las compras institucionales y los apoyos de innovación son carriles distintos; no confundir innovación genérica con un brief audiovisual"
+    },
+    {
+      "id": "uruguay_xxi",
+      "name": "Uruguay XXI",
+      "url": "https://www.uruguayxxi.gub.uy/es/quienes-somos/llamados-licitaciones/",
+      "coverage": "not_checked",
+      "access_note": "Listado comercial específico verificado, con empleos que se excluyen. El ejemplo audiovisual CTI comprobado cerró 21/06/2026; no es lead abierto."
+    },
+    {
+      "id": "tap",
+      "name": "Tap — External RFPs",
+      "url": "https://tap.co/guide/pitch-for-external-rfps",
+      "coverage": "partial",
+      "access_note": "Función para agencias, no workspaces de marcas anunciantes. No se ha confirmado que admita todas las especialidades/regiones de SOUTS ni que External RFPs sea gratis. No se encontró/verificó endpoint RSS/API/export. No hay cuenta ni integración configuradas."
+    },
+    {
+      "id": "ted",
+      "name": "TED Europa",
+      "url": "https://ted.europa.eu/en/",
+      "coverage": "not_checked",
+      "access_note": "Verificar admisión de proveedor uruguayo, idioma, país, registros, ejecución y condiciones del procedimiento"
+    },
+    {
+      "id": "sam",
+      "name": "SAM.gov",
+      "url": "https://sam.gov/opportunities",
+      "coverage": "not_checked",
+      "access_note": "No asumir acceso por ver publicación pública: revisar set-asides, país, UEI/SAM y requisitos del aviso"
+    },
+    {
+      "id": "developmentaid",
+      "name": "DevelopmentAid",
+      "url": null,
+      "coverage": "not_checked",
+      "access_note": "No contar cobertura ni pagar acceso hasta verificar portal y condiciones"
+    },
+    {
+      "id": "sap_discovery",
+      "name": "SAP Business Network Discovery",
+      "url": null,
+      "coverage": "not_checked",
+      "access_note": "Verificar producto y alta de proveedor. No registrar ni aceptar términos sin permiso"
+    },
+    {
+      "id": "odwyer",
+      "name": "O'Dwyer's RFPs",
+      "url": null,
+      "coverage": "not_checked",
+      "access_note": "Contrastar cualquier agregación con publicación original del comprador"
+    },
+    {
+      "id": "clearbid",
+      "name": "ClearBid",
+      "url": null,
+      "coverage": "not_checked",
+      "access_note": "Nombre ambiguo: productos encontrados para SAM.gov, GeM India y mercados británicos, no acreditados como radar uruguayo. Excluido del núcleo hasta identificar el dominio pretendido."
+    },
+    {
+      "id": "acau_procurement",
+      "name": "ACAU — Servicios",
+      "url": "https://www.acau.gub.uy/innovaportal/v/130/1/acau/llamados.html",
+      "coverage": "not_checked",
+      "access_note": "Listado oficial indexado verificado, incluye históricos cerrados. Separado de fondos/IP. HTTP directo falló en una prueba; mantener cobertura honesta."
+    },
+    {
+      "id": "anii_procurement",
+      "name": "ANII — Compras",
+      "url": "https://adquisiciones.anii.org.uy/vigentes/",
+      "coverage": "not_checked",
+      "access_note": "HTTP 200 y título ANII - PORTAL DE COMPRAS Y CONVOCATORIAS verificados. Excluir empleos y separar de apoyos de innovación."
+    }
+  ],
+  "opportunities": [
+    {
+      "id": "06b8b98adb6e0dfa2953e810",
+      "title": "Provision of services by an established Digital Media Firm/Agency to develop a Communication Package and Digital Media Amplification for the Radio Education Project.",
+      "buyer": "UNESCO — Islamabad Office",
+      "reference": "",
+      "kind": "contract",
+      "vertical": "education",
+      "deadline": "2026-12-03",
+      "deadline_time": "15:00",
+      "deadline_timezone": "GMT +5:00",
+      "budget_text": "No publicado en el aviso consultado",
+      "fit": "Solicita miniserie web de tres partes, minidocumental cinematográfico de tres minutos y recorrido infográfico con testimonios y animaciones. Incluye amplificación digital, canales propios y pauta geolocalizada: alcance adicional no confirmado para SOUTS.",
+      "deliverables": null,
+      "requirements_evidence": "Descripción exige firma/agencia de medios digitales establecida, creación de contenidos y estrategia con creadores profesionales, canales digitales existentes de la firma y promoción geolocalizada. Umbrales de experiencia, acreditaciones, derechos, idiomas, registros y anexos no verificados. Recuperación HTTP directa bloqueada con 403; no se accedió a documentos autenticados.",
+      "eligibility": "unknown",
+      "eligibility_evidence": "El aviso identifica Pakistán como beneficiario, no como lista de países de proveedores admitidos. Admisión de empresa uruguaya, registros y requisitos de establecimiento no comprobados; anexo 01 Form AM10-7_Procurement Notice_290.pdf no recuperado.",
+      "requirements_status": "pending",
+      "ai_policy": "unspecified",
+      "next_action": "Recuperar anexo público y verificar países admitidos, experiencia, canales, logística y política IA antes de evaluar. Plazo muy próximo; mantener bloqueado sin puntaje y sin contacto.",
+      "verified_on": "2026-12-02",
+      "score": null,
+      "total_score": null,
+      "source_url": "https://www.ungm.org/Public/Notice/323270",
+      "source_name": "UN Global Marketplace",
+      "status": "pending",
+      "ai_policy_label": "No explicitada; revisar bases"
+    },
+    {
+      "id": "bc1c2cb3a1e4e80d049ca051",
+      "title": "RFP 26-065 Paid Media Services_Pub.pdf",
+      "buyer": "Inter-American Development Bank — Corporate Procurement",
+      "reference": "RFP 26-065",
+      "kind": "contract",
+      "vertical": "advertising",
+      "deadline": null,
+      "deadline_time": null,
+      "deadline_timezone": "unknown",
+      "budget_text": "No publicado en el listado consultado",
+      "fit": "Encaje exploratorio en publicidad por título Paid Media Services; no se verificó que incluya producción audiovisual o animación. Podría ser exclusivamente compra/gestión de medios: no priorizar comercialmente sin objeto detallado.",
+      "deliverables": null,
+      "requirements_evidence": "Supplier Registration Form verificado como condición general del portal. Documentos específicos, experiencia, facturación, seguros, equipo, alcance y fechas pendientes; HTTP directo del listado 403 impidió extraer enlaces. No se realizó alta ni solicitud de documentos al comprador.",
+      "eligibility": "unknown",
+      "eligibility_evidence": "Listado oficial exige completar y enviar Supplier Registration Form para responder. Registro de SOUTS no confirmado; sin pliego no se verifica admisión de empresa uruguaya ni otros excluyentes.",
+      "requirements_status": "pending",
+      "ai_policy": "unspecified",
+      "next_action": "Obtener documento público enlazado y comprobar cierre, objeto y requisitos; descartar si solo pide pauta/medios sin producción. Cualquier alta o solicitud al comprador requiere autorización de Yves.",
+      "verified_on": "2026-12-02",
+      "score": null,
+      "total_score": null,
+      "source_url": "https://iadb.org/en/how-we-can-work-together/procurement/corporate-procurement/corporate-procurement-opportunities",
+      "source_name": "BID — Compras corporativas",
+      "status": "pending",
+      "ai_policy_label": "No explicitada; revisar bases"
+    },
+    {
+      "id": "815e0b5eb973b957968d8bfb",
+      "title": "CONTRATACIÓN SERVICIO AUDIOVISUAL",
+      "buyer": "Intendencia de Montevideo — Municipio F / Sala Lazaroff",
+      "reference": "D197626/2026",
+      "kind": "contract",
+      "vertical": "institutional",
+      "deadline": "2026-11-20",
+      "deadline_time": "23:59",
+      "deadline_timezone": "unknown",
+      "budget_text": "No publicado en el detalle/pliego consultados",
+      "fit": "Servicio audiovisual real: cinco jornadas de video y dos de fotografía, dos reels promocionales, dos reels generales, dos videos resumen de 1–2 minutos y versiones vertical/horizontal. Encaje por entregable, no por capacidades acreditadas de SOUTS.",
+      "deliverables": null,
+      "requirements_evidence": "Experiencia artística/cultural acreditada, trabajos similares, disponibilidad y detalle de equipamiento; 30–40 fotos editadas en total; primera entrega de dos reels en 48 horas de la primera jornada. Precios sin IVA/IVA/total y costos completos. Capacidad de cumplimiento de SOUTS no comprobada.",
+      "eligibility": "unknown",
+      "eligibility_evidence": "Pliego requiere razón social, RUT, portfolio y antecedentes similares; no se verificaron situación jurídica ni RUPE de SOUTS ni todos los requisitos administrativos. No se afirma elegibilidad uruguaya confirmada.",
+      "requirements_status": "pending",
+      "ai_policy": "unspecified",
+      "next_action": "Archivar bloqueado por vencimiento; no preparar envío ni contactar. Solo reevaluar si aparece reapertura oficial.",
+      "verified_on": "2026-12-02",
+      "score": null,
+      "total_score": null,
+      "source_url": "https://comprasestatales.gub.uy/consultas/detalle/id/i506126",
+      "source_name": "Compras Estatales / ARCE",
+      "status": "expired",
+      "ai_policy_label": "No explicitada; revisar bases"
+    }
+  ],
+  "content_hash": "a3253f7452c01f44a885289f2f0909f7fca9d487915ddd007953e5c378683007",
+  "published_at": "2026-12-03T01:45:13.879872+00:00"
+}

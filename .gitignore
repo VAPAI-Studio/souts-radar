@@ -1,0 +1,11 @@
+.env
+.env.*
+*.db
+*.db-*
+*.sqlite*
+credentials/
+auth.json
+*.pem
+__pycache__/
+node_modules/
+data.json.new
