@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_scan_at": "2026-12-03T09:03:22.607855-03:00",
+  "last_scan_at": "2026-12-03T13:14:58.216174-03:00",
   "total_in_ledger": 3,
   "scoring": {
     "fit": 30,
@@ -21,21 +21,21 @@
       "id": "arce",
       "name": "Compras Estatales / ARCE",
       "url": "https://www.comprasestatales.gub.uy/consultas/buscar",
-      "coverage": "partial",
+      "coverage": "not_checked",
       "access_note": "Verificar pliego y RUPE, cuya finalización no está confirmada"
     },
     {
       "id": "ungm",
       "name": "UN Global Marketplace",
       "url": "https://www.ungm.org/Public/Notice",
-      "coverage": "blocked",
+      "coverage": "not_checked",
       "access_note": "El aviso de ejemplo está vencido: sirve solo para verificar el portal. No importarlo como lead abierto. Pro/TAS no activado; API no configurada. Verificar autorización y términos; no tratar como dataset abierto."
     },
     {
       "id": "idb_corporate",
       "name": "BID — Compras corporativas",
       "url": "https://iadb.org/en/how-we-can-work-together/procurement/corporate-procurement/corporate-procurement-opportunities",
-      "coverage": "blocked",
+      "coverage": "partial",
       "access_note": "La página exige Supplier Registration Form para responder; no registrar al estudio automáticamente"
     },
     {
@@ -49,7 +49,7 @@
       "id": "world_bank",
       "name": "Banco Mundial — Business Opportunities",
       "url": "https://projects.worldbank.org/en/projects-operations/opportunities",
-      "coverage": "partial",
+      "coverage": "not_checked",
       "access_note": "Comprador suele ser ejecutor local, no el Banco Mundial. Plazo se rige por lugar y pliego; verificar países/proveedores y alcance presencial"
     },
     {
@@ -151,13 +151,13 @@
       "budget_text": "No publicado en el listado consultado",
       "fit": "Encaje exploratorio en publicidad por título Paid Media Services; no se verificó que incluya producción audiovisual o animación. Podría ser exclusivamente compra/gestión de medios: no priorizar comercialmente sin objeto detallado.",
       "deliverables": null,
-      "requirements_evidence": "Supplier Registration Form verificado como condición general del portal. Documentos específicos, experiencia, facturación, seguros, equipo, alcance y fechas pendientes; HTTP directo del listado 403 impidió extraer enlaces. No se realizó alta ni solicitud de documentos al comprador.",
+      "requirements_evidence": "Supplier Registration Form verificado como condición general del portal. Documentos específicos, experiencia, facturación, seguros, equipo, alcance y fechas pendientes; HTTP directo del listado 403 impidió extraer enlaces. No se realizó alta ni solicitud de documentos al comprador. Revisión 2026-12-03: extracción primaria no devuelve documentos y navegador bloqueado por Cloudflare; no se recuperó el PDF.",
       "eligibility": "unknown",
       "eligibility_evidence": "Listado oficial exige completar y enviar Supplier Registration Form para responder. Registro de SOUTS no confirmado; sin pliego no se verifica admisión de empresa uruguaya ni otros excluyentes.",
       "requirements_status": "pending",
       "ai_policy": "unspecified",
-      "next_action": "Obtener documento público enlazado y comprobar cierre, objeto y requisitos; descartar si solo pide pauta/medios sin producción. Cualquier alta o solicitud al comprador requiere autorización de Yves.",
-      "verified_on": "2026-12-02",
+      "next_action": "Descartado del seguimiento activo por vencimiento informado por Yves. No preparar propuesta ni registrar proveedor. Solo reevaluar ante reapertura oficial.",
+      "verified_on": "2026-12-03",
       "score": null,
       "total_score": null,
       "source_url": "https://iadb.org/en/how-we-can-work-together/procurement/corporate-procurement/corporate-procurement-opportunities",
@@ -220,6 +220,6 @@
       "ai_policy_label": "No explicitada; revisar bases"
     }
   ],
-  "content_hash": "ac755804537df2ec05886adc869832d186a1ffc98309b8c4c9141d49c1babca9",
-  "published_at": "2026-12-03T12:05:14.188904+00:00"
+  "content_hash": "0b8f70c1b90b7be7012bbddf2542c51f8640d992f49190e54795fbe8705dc300",
+  "published_at": "2026-12-03T16:15:13.702413+00:00"
 }
