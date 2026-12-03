@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_scan_at": "2026-12-02T22:24:46.881243-03:00",
+  "last_scan_at": "2026-12-03T09:03:22.607855-03:00",
   "total_in_ledger": 3,
   "scoring": {
     "fit": 30,
@@ -28,14 +28,14 @@
       "id": "ungm",
       "name": "UN Global Marketplace",
       "url": "https://www.ungm.org/Public/Notice",
-      "coverage": "partial",
+      "coverage": "blocked",
       "access_note": "El aviso de ejemplo está vencido: sirve solo para verificar el portal. No importarlo como lead abierto. Pro/TAS no activado; API no configurada. Verificar autorización y términos; no tratar como dataset abierto."
     },
     {
       "id": "idb_corporate",
       "name": "BID — Compras corporativas",
       "url": "https://iadb.org/en/how-we-can-work-together/procurement/corporate-procurement/corporate-procurement-opportunities",
-      "coverage": "partial",
+      "coverage": "blocked",
       "access_note": "La página exige Supplier Registration Form para responder; no registrar al estudio automáticamente"
     },
     {
@@ -49,7 +49,7 @@
       "id": "world_bank",
       "name": "Banco Mundial — Business Opportunities",
       "url": "https://projects.worldbank.org/en/projects-operations/opportunities",
-      "coverage": "not_checked",
+      "coverage": "partial",
       "access_note": "Comprador suele ser ejecutor local, no el Banco Mundial. Plazo se rige por lugar y pliego; verificar países/proveedores y alcance presencial"
     },
     {
@@ -77,7 +77,7 @@
       "id": "tap",
       "name": "Tap — External RFPs",
       "url": "https://tap.co/guide/pitch-for-external-rfps",
-      "coverage": "partial",
+      "coverage": "not_checked",
       "access_note": "Función para agencias, no workspaces de marcas anunciantes. No se ha confirmado que admita todas las especialidades/regiones de SOUTS ni que External RFPs sea gratis. No se encontró/verificó endpoint RSS/API/export. No hay cuenta ni integración configuradas."
     },
     {
@@ -220,6 +220,6 @@
       "ai_policy_label": "No explicitada; revisar bases"
     }
   ],
-  "content_hash": "0db1d811d01c27d5cb9da6448d515e047749c58408823840ea843a9371855792",
-  "published_at": "2026-12-03T10:00:14.005967+00:00"
+  "content_hash": "ac755804537df2ec05886adc869832d186a1ffc98309b8c4c9141d49c1babca9",
+  "published_at": "2026-12-03T12:05:14.188904+00:00"
 }
