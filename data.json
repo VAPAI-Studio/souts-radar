@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_scan_at": "2026-12-03T13:14:58.216174-03:00",
-  "total_in_ledger": 3,
+  "last_scan_at": "2026-12-04T09:03:57.211473-03:00",
+  "total_in_ledger": 5,
   "scoring": {
     "fit": 30,
     "profitability": 25,
@@ -21,14 +21,14 @@
       "id": "arce",
       "name": "Compras Estatales / ARCE",
       "url": "https://www.comprasestatales.gub.uy/consultas/buscar",
-      "coverage": "not_checked",
+      "coverage": "partial",
       "access_note": "Verificar pliego y RUPE, cuya finalización no está confirmada"
     },
     {
       "id": "ungm",
       "name": "UN Global Marketplace",
       "url": "https://www.ungm.org/Public/Notice",
-      "coverage": "not_checked",
+      "coverage": "partial",
       "access_note": "El aviso de ejemplo está vencido: sirve solo para verificar el portal. No importarlo como lead abierto. Pro/TAS no activado; API no configurada. Verificar autorización y términos; no tratar como dataset abierto."
     },
     {
@@ -42,14 +42,14 @@
       "id": "idb_projects",
       "name": "BID — proyectos y BEO",
       "url": "https://www.iadb.org/en/how-we-can-work-together/procurement/procurement-projects/procurement-notices",
-      "coverage": "not_checked",
+      "coverage": "partial",
       "access_note": "Separado de BEO y compras corporativas. Dataset histórico hasta 2025 no equivale a feed vigente. Verificar acceso en cada corrida."
     },
     {
       "id": "world_bank",
       "name": "Banco Mundial — Business Opportunities",
       "url": "https://projects.worldbank.org/en/projects-operations/opportunities",
-      "coverage": "not_checked",
+      "coverage": "partial",
       "access_note": "Comprador suele ser ejecutor local, no el Banco Mundial. Plazo se rige por lugar y pliego; verificar países/proveedores y alcance presencial"
     },
     {
@@ -70,14 +70,14 @@
       "id": "uruguay_xxi",
       "name": "Uruguay XXI",
       "url": "https://www.uruguayxxi.gub.uy/es/quienes-somos/llamados-licitaciones/",
-      "coverage": "not_checked",
+      "coverage": "checked",
       "access_note": "Listado comercial específico verificado, con empleos que se excluyen. El ejemplo audiovisual CTI comprobado cerró 21/06/2026; no es lead abierto."
     },
     {
       "id": "tap",
       "name": "Tap — External RFPs",
       "url": "https://tap.co/guide/pitch-for-external-rfps",
-      "coverage": "not_checked",
+      "coverage": "blocked",
       "access_note": "Función para agencias, no workspaces de marcas anunciantes. No se ha confirmado que admita todas las especialidades/regiones de SOUTS ni que External RFPs sea gratis. No se encontró/verificó endpoint RSS/API/export. No hay cuenta ni integración configuradas."
     },
     {
@@ -126,18 +126,72 @@
       "id": "acau_procurement",
       "name": "ACAU — Servicios",
       "url": "https://www.acau.gub.uy/innovaportal/v/130/1/acau/llamados.html",
-      "coverage": "not_checked",
+      "coverage": "partial",
       "access_note": "Listado oficial indexado verificado, incluye históricos cerrados. Separado de fondos/IP. HTTP directo falló en una prueba; mantener cobertura honesta."
     },
     {
       "id": "anii_procurement",
       "name": "ANII — Compras",
       "url": "https://adquisiciones.anii.org.uy/vigentes/",
-      "coverage": "not_checked",
+      "coverage": "checked",
       "access_note": "HTTP 200 y título ANII - PORTAL DE COMPRAS Y CONVOCATORIAS verificados. Excluir empleos y separar de apoyos de innovación."
     }
   ],
   "opportunities": [
+    {
+      "id": "978503a4b653e305767af578",
+      "title": "OSH-Request for Quotation: Production of 4 Human Impact Video Stories",
+      "buyer": "International Labour Organization (ILO)",
+      "reference": "rfx_15004_ROAP",
+      "kind": "contract",
+      "vertical": "institutional",
+      "deadline": "2026-12-11",
+      "deadline_time": "07:30",
+      "deadline_timezone": "GMT+01:00",
+      "budget_text": "No publicado en la ficha pública consultada",
+      "fit": "Producción de cuatro historias audiovisuales de impacto humano sobre seguridad y salud laboral; encaje por entregable institucional, condicionado a alcance, idioma y rodaje aún desconocidos.",
+      "deliverables": "Título oficial: producción de 4 Human Impact Video Stories. Beneficiario Sri Lanka. Duración, formatos, idiomas y fechas de producción no informados en la ficha recuperada.",
+      "requirements_evidence": "UNGM nivel Basic, presentación en Jaggaer antes del cierre y conformidad RFQ/anexos. Documentos visibles en ficha son guías de usuario; no acreditan requisitos técnicos ni política IA. Sin evidencia de cumplimiento por SOUTS.",
+      "eligibility": "unknown",
+      "eligibility_evidence": "Ficha indica Sri Lanka como país beneficiario y registro Basic; eso no acredita admisión de proveedor uruguayo. Oferta exige cumplir RFQ y anexos y presentarse en ILO e-Sourcing Jaggaer; no se verificaron ToR ni registro de SOUTS.",
+      "requirements_status": "pending",
+      "ai_policy": "unspecified",
+      "next_action": "Localizar ToR y anexos técnicos públicos de rfx_15004_ROAP y verificar países admitidos, rodaje en Sri Lanka, idiomas, experiencia mínima y política IA. Si requieren acceso autenticado, solicitar autorización antes de alta; no preparar oferta comercial sin estos filtros.",
+      "verified_on": "2026-12-04",
+      "score": null,
+      "total_score": null,
+      "source_url": "https://www.ungm.org/Public/Notice/323798",
+      "source_name": "UN Global Marketplace",
+      "status": "pending",
+      "ai_policy_label": "No explicitada; revisar bases"
+    },
+    {
+      "id": "72a9587c941fe7cddd4a9017",
+      "title": "Hiring of Media Communication Firm",
+      "buyer": "Sindh Social Protection Authority, Social Protection Department, Government of Sindh",
+      "reference": "PK-SPA-573567-NC-RFB",
+      "kind": "contract",
+      "vertical": "institutional",
+      "deadline": "2026-12-17",
+      "deadline_time": "11:30",
+      "deadline_timezone": "unknown",
+      "budget_text": "No publicado; Rs.5,000 es costo opcional de compra del pliego, no presupuesto del contrato. Aviso permite descargar pliego gratis.",
+      "fit": "El objeto integra diseño creativo, producción multimedia y ejecución de campañas de protección social. Encaje parcial audiovisual; coordinación de medios y ejecución local en Pakistán no confirmadas para SOUTS.",
+      "deliverables": "Integrated creative design, multimedia production, campaign execution and media coordination services para prioridades de comunicación SSPDS en Sindh, Pakistán. Volúmenes y cronograma técnico pendientes del pliego.",
+      "requirements_evidence": "RFB no consultoría, un sobre; presentación física en Karachi; Bid-Securing Declaration obligatoria y divulgación de beneficial ownership del adjudicatario. Pliego en inglés. Registro, experiencia mínima, medios locales y demás exclusiones no verificados. Reunión previa anunciada 03/12/2026; el aviso la presenta como recomendada, no se presume excluyente.",
+      "eligibility": "conditional",
+      "eligibility_evidence": "Aviso indica national competitive procurement abierto a eligible Bidders conforme a Procurement Regulations del Banco Mundial; no confirma por sí solo admisión y requisitos de empresa uruguaya. Entrega física obligatoria en Karachi, no electronic bidding. Pliego específico no localizado en portal del ejecutor, que solo mostró avisos de 2023.",
+      "requirements_status": "pending",
+      "ai_policy": "unspecified",
+      "next_action": "Localizar pliego 2026 gratuito del ejecutor y verificar admisión extranjera, registros fiscales, experiencia, idiomas, presencia local, alcance/presupuesto y restricciones IA. No pagar pliego ni comprometer representación o envío físico sin autorización.",
+      "verified_on": "2026-12-04",
+      "score": null,
+      "total_score": null,
+      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484382",
+      "source_name": "Banco Mundial — Business Opportunities",
+      "status": "pending",
+      "ai_policy_label": "No explicitada; revisar bases"
+    },
     {
       "id": "bc1c2cb3a1e4e80d049ca051",
       "title": "RFP 26-065 Paid Media Services_Pub.pdf",
@@ -220,6 +274,6 @@
       "ai_policy_label": "No explicitada; revisar bases"
     }
   ],
-  "content_hash": "0b8f70c1b90b7be7012bbddf2542c51f8640d992f49190e54795fbe8705dc300",
-  "published_at": "2026-12-03T16:15:13.702413+00:00"
+  "content_hash": "787fd4742e79a5149b9786991d09b9a42224bd968602c3b1ab2d3d0b84406e6f",
+  "published_at": "2026-12-04T12:05:13.755401+00:00"
 }
