@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_scan_at": "2026-12-04T09:03:57.211473-03:00",
+  "last_scan_at": "2026-12-05T09:04:31.246733-03:00",
   "total_in_ledger": 5,
   "scoring": {
     "fit": 30,
@@ -70,7 +70,7 @@
       "id": "uruguay_xxi",
       "name": "Uruguay XXI",
       "url": "https://www.uruguayxxi.gub.uy/es/quienes-somos/llamados-licitaciones/",
-      "coverage": "checked",
+      "coverage": "partial",
       "access_note": "Listado comercial específico verificado, con empleos que se excluyen. El ejemplo audiovisual CTI comprobado cerró 21/06/2026; no es lead abierto."
     },
     {
@@ -139,6 +139,33 @@
   ],
   "opportunities": [
     {
+      "id": "72a9587c941fe7cddd4a9017",
+      "title": "Hiring of Media Communication Firm",
+      "buyer": "Sindh Social Protection Authority, Social Protection Department, Government of Sindh",
+      "reference": "PK-SPA-573567-NC-RFB",
+      "kind": "contract",
+      "vertical": "institutional",
+      "deadline": "2026-12-17",
+      "deadline_time": "11:30",
+      "deadline_timezone": "unknown",
+      "budget_text": "No publicado; Rs.5,000 corresponde a compra opcional del pliego, no presupuesto. Aviso permite descarga gratuita.",
+      "fit": "Diseño creativo, producción multimedia y ejecución de campañas de protección social. Encaje audiovisual parcial; coordinación de medios y ejecución en Pakistán no confirmadas para SOUTS.",
+      "deliverables": "Integrated creative design, multimedia production, campaign execution and media coordination services para prioridades SSPDS en Sindh, Pakistán. Volúmenes y cronograma técnico pendientes del pliego.",
+      "requirements_evidence": "RFB de servicios no consultoría, un sobre; ofertas físicas en Karachi, declaración Bid-Securing obligatoria y divulgación de beneficial ownership del adjudicatario. Pliego en inglés; reunión previa03/12/2026 presentada como recomendada. Experiencia, registros y cumplimiento SOUTS no acreditados. Restricciones IA no publicadas en aviso consultado.",
+      "eligibility": "conditional",
+      "eligibility_evidence": "Aviso primario indica national competitive procurement abierto a eligible Bidders según Procurement Regulations, sin confirmar por sí solo admisión de empresa uruguaya. Entrega física obligatoria en Karachi y sin electronic bidding. Requisitos de país, registros y experiencia pendientes del pliego específico.",
+      "requirements_status": "pending",
+      "ai_policy": "unspecified",
+      "next_action": "Localizar pliego gratuito del ejecutor y verificar admisión extranjera, registros, experiencia, idiomas, presencia local, presupuesto y política IA. No pagar ni comprometer representación o entrega física sin autorización.",
+      "verified_on": "2026-12-05",
+      "score": null,
+      "total_score": null,
+      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484382",
+      "source_name": "Banco Mundial — Business Opportunities",
+      "status": "pending",
+      "ai_policy_label": "No explicitada; revisar bases"
+    },
+    {
       "id": "978503a4b653e305767af578",
       "title": "OSH-Request for Quotation: Production of 4 Human Impact Video Stories",
       "buyer": "International Labour Organization (ILO)",
@@ -162,33 +189,6 @@
       "total_score": null,
       "source_url": "https://www.ungm.org/Public/Notice/323798",
       "source_name": "UN Global Marketplace",
-      "status": "pending",
-      "ai_policy_label": "No explicitada; revisar bases"
-    },
-    {
-      "id": "72a9587c941fe7cddd4a9017",
-      "title": "Hiring of Media Communication Firm",
-      "buyer": "Sindh Social Protection Authority, Social Protection Department, Government of Sindh",
-      "reference": "PK-SPA-573567-NC-RFB",
-      "kind": "contract",
-      "vertical": "institutional",
-      "deadline": "2026-12-17",
-      "deadline_time": "11:30",
-      "deadline_timezone": "unknown",
-      "budget_text": "No publicado; Rs.5,000 es costo opcional de compra del pliego, no presupuesto del contrato. Aviso permite descargar pliego gratis.",
-      "fit": "El objeto integra diseño creativo, producción multimedia y ejecución de campañas de protección social. Encaje parcial audiovisual; coordinación de medios y ejecución local en Pakistán no confirmadas para SOUTS.",
-      "deliverables": "Integrated creative design, multimedia production, campaign execution and media coordination services para prioridades de comunicación SSPDS en Sindh, Pakistán. Volúmenes y cronograma técnico pendientes del pliego.",
-      "requirements_evidence": "RFB no consultoría, un sobre; presentación física en Karachi; Bid-Securing Declaration obligatoria y divulgación de beneficial ownership del adjudicatario. Pliego en inglés. Registro, experiencia mínima, medios locales y demás exclusiones no verificados. Reunión previa anunciada 03/12/2026; el aviso la presenta como recomendada, no se presume excluyente.",
-      "eligibility": "conditional",
-      "eligibility_evidence": "Aviso indica national competitive procurement abierto a eligible Bidders conforme a Procurement Regulations del Banco Mundial; no confirma por sí solo admisión y requisitos de empresa uruguaya. Entrega física obligatoria en Karachi, no electronic bidding. Pliego específico no localizado en portal del ejecutor, que solo mostró avisos de 2023.",
-      "requirements_status": "pending",
-      "ai_policy": "unspecified",
-      "next_action": "Localizar pliego 2026 gratuito del ejecutor y verificar admisión extranjera, registros fiscales, experiencia, idiomas, presencia local, alcance/presupuesto y restricciones IA. No pagar pliego ni comprometer representación o envío físico sin autorización.",
-      "verified_on": "2026-12-04",
-      "score": null,
-      "total_score": null,
-      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484382",
-      "source_name": "Banco Mundial — Business Opportunities",
       "status": "pending",
       "ai_policy_label": "No explicitada; revisar bases"
     },
@@ -274,6 +274,6 @@
       "ai_policy_label": "No explicitada; revisar bases"
     }
   ],
-  "content_hash": "787fd4742e79a5149b9786991d09b9a42224bd968602c3b1ab2d3d0b84406e6f",
-  "published_at": "2026-12-04T12:05:13.755401+00:00"
+  "content_hash": "ddc401c592edc9c45d409b193141ee0db4fe162a86128a57f1d90aa809e3cffb",
+  "published_at": "2026-12-05T12:05:14.240021+00:00"
 }
