@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_scan_at": "2026-12-05T09:04:31.246733-03:00",
+  "last_scan_at": "2026-12-06T09:03:29.572894-03:00",
   "total_in_ledger": 5,
   "scoring": {
     "fit": 30,
@@ -70,14 +70,14 @@
       "id": "uruguay_xxi",
       "name": "Uruguay XXI",
       "url": "https://www.uruguayxxi.gub.uy/es/quienes-somos/llamados-licitaciones/",
-      "coverage": "partial",
+      "coverage": "not_checked",
       "access_note": "Listado comercial específico verificado, con empleos que se excluyen. El ejemplo audiovisual CTI comprobado cerró 21/06/2026; no es lead abierto."
     },
     {
       "id": "tap",
       "name": "Tap — External RFPs",
       "url": "https://tap.co/guide/pitch-for-external-rfps",
-      "coverage": "blocked",
+      "coverage": "not_checked",
       "access_note": "Función para agencias, no workspaces de marcas anunciantes. No se ha confirmado que admita todas las especialidades/regiones de SOUTS ni que External RFPs sea gratis. No se encontró/verificó endpoint RSS/API/export. No hay cuenta ni integración configuradas."
     },
     {
@@ -126,14 +126,14 @@
       "id": "acau_procurement",
       "name": "ACAU — Servicios",
       "url": "https://www.acau.gub.uy/innovaportal/v/130/1/acau/llamados.html",
-      "coverage": "partial",
+      "coverage": "not_checked",
       "access_note": "Listado oficial indexado verificado, incluye históricos cerrados. Separado de fondos/IP. HTTP directo falló en una prueba; mantener cobertura honesta."
     },
     {
       "id": "anii_procurement",
       "name": "ANII — Compras",
       "url": "https://adquisiciones.anii.org.uy/vigentes/",
-      "coverage": "checked",
+      "coverage": "not_checked",
       "access_note": "HTTP 200 y título ANII - PORTAL DE COMPRAS Y CONVOCATORIAS verificados. Excluir empleos y separar de apoyos de innovación."
     }
   ],
@@ -274,6 +274,6 @@
       "ai_policy_label": "No explicitada; revisar bases"
     }
   ],
-  "content_hash": "ddc401c592edc9c45d409b193141ee0db4fe162a86128a57f1d90aa809e3cffb",
-  "published_at": "2026-12-05T12:05:14.240021+00:00"
+  "content_hash": "aac0991694b64254159dd1bad9a36f4a31581c086c2e895e40de3c0e35d0828c",
+  "published_at": "2026-12-06T12:05:14.284128+00:00"
 }
