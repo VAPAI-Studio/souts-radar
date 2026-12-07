@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_scan_at": "2026-12-06T09:03:29.572894-03:00",
-  "total_in_ledger": 5,
+  "last_scan_at": "2026-12-07T09:04:11.014239-03:00",
+  "total_in_ledger": 6,
   "scoring": {
     "fit": 30,
     "profitability": 25,
@@ -42,7 +42,7 @@
       "id": "idb_projects",
       "name": "BID — proyectos y BEO",
       "url": "https://www.iadb.org/en/how-we-can-work-together/procurement/procurement-projects/procurement-notices",
-      "coverage": "partial",
+      "coverage": "not_checked",
       "access_note": "Separado de BEO y compras corporativas. Dataset histórico hasta 2025 no equivale a feed vigente. Verificar acceso en cada corrida."
     },
     {
@@ -70,7 +70,7 @@
       "id": "uruguay_xxi",
       "name": "Uruguay XXI",
       "url": "https://www.uruguayxxi.gub.uy/es/quienes-somos/llamados-licitaciones/",
-      "coverage": "not_checked",
+      "coverage": "partial",
       "access_note": "Listado comercial específico verificado, con empleos que se excluyen. El ejemplo audiovisual CTI comprobado cerró 21/06/2026; no es lead abierto."
     },
     {
@@ -126,18 +126,45 @@
       "id": "acau_procurement",
       "name": "ACAU — Servicios",
       "url": "https://www.acau.gub.uy/innovaportal/v/130/1/acau/llamados.html",
-      "coverage": "not_checked",
+      "coverage": "partial",
       "access_note": "Listado oficial indexado verificado, incluye históricos cerrados. Separado de fondos/IP. HTTP directo falló en una prueba; mantener cobertura honesta."
     },
     {
       "id": "anii_procurement",
       "name": "ANII — Compras",
       "url": "https://adquisiciones.anii.org.uy/vigentes/",
-      "coverage": "not_checked",
+      "coverage": "checked",
       "access_note": "HTTP 200 y título ANII - PORTAL DE COMPRAS Y CONVOCATORIAS verificados. Excluir empleos y separar de apoyos de innovación."
     }
   ],
   "opportunities": [
+    {
+      "id": "e98ed46f4efe7476a49c5f07",
+      "title": "Llamado para Servicios de PR y Comunicación Corporativa",
+      "buyer": "Uruguay XXI",
+      "reference": "",
+      "kind": "contract",
+      "vertical": "institutional",
+      "deadline": "2026-12-18",
+      "deadline_time": null,
+      "deadline_timezone": "unknown",
+      "budget_text": "No publicado en el índice consultado; pliego pendiente",
+      "fit": "Posible vínculo con comunicación institucional; no confirmado que incluya entregables audiovisuales. No recomendar comercialmente hasta revisar alcance.",
+      "deliverables": "Título publicado: servicios de PR y Comunicación Corporativa. Alcance, geografía de ejecución y componentes audiovisuales pendientes de pliego.",
+      "requirements_evidence": "Sin ficha ni anexos revisados: experiencia PR, dotación, idiomas, registros, derechos y condiciones IA desconocidos. No asumir cumplimiento de SOUTS.",
+      "eligibility": "unknown",
+      "eligibility_evidence": "Solo verificado índice oficial. No verificados países admitidos, registros, experiencia ni posibilidad de participación de empresa uruguaya; RUPE pendiente de confirmar.",
+      "requirements_status": "pending",
+      "ai_policy": "unspecified",
+      "next_action": "Abrir ficha primaria y descargar bases; confirmar cierre exacto, componente audiovisual, admisión de empresa uruguaya y requisitos excluyentes. Descartar si solo requiere PR ajeno al alcance de SOUTS.",
+      "verified_on": "2026-12-07",
+      "score": null,
+      "total_score": null,
+      "source_url": "https://www.uruguayxxi.gub.uy/es/quienes-somos/llamados-licitaciones/llamado-para-servicios-de-pr-y-comunicacion-corporativa/",
+      "source_name": "Uruguay XXI",
+      "status": "pending",
+      "ai_policy_label": "No explicitada; revisar bases"
+    },
     {
       "id": "72a9587c941fe7cddd4a9017",
       "title": "Hiring of Media Communication Firm",
@@ -274,6 +301,6 @@
       "ai_policy_label": "No explicitada; revisar bases"
     }
   ],
-  "content_hash": "aac0991694b64254159dd1bad9a36f4a31581c086c2e895e40de3c0e35d0828c",
-  "published_at": "2026-12-06T12:05:14.284128+00:00"
+  "content_hash": "52fe9fe67befce0644507b67c7334873b72594c44c4c5d46d90b780908599027",
+  "published_at": "2026-12-07T12:05:13.727815+00:00"
 }
