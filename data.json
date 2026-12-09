@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_scan_at": "2026-12-08T09:03:41.118274-03:00",
+  "last_scan_at": "2026-12-09T09:03:28.621475-03:00",
   "total_in_ledger": 8,
   "scoring": {
     "fit": 30,
@@ -35,14 +35,14 @@
       "id": "idb_corporate",
       "name": "BID — Compras corporativas",
       "url": "https://iadb.org/en/how-we-can-work-together/procurement/corporate-procurement/corporate-procurement-opportunities",
-      "coverage": "partial",
+      "coverage": "blocked",
       "access_note": "La página exige Supplier Registration Form para responder; no registrar al estudio automáticamente"
     },
     {
       "id": "idb_projects",
       "name": "BID — proyectos y BEO",
       "url": "https://www.iadb.org/en/how-we-can-work-together/procurement/procurement-projects/procurement-notices",
-      "coverage": "blocked",
+      "coverage": "partial",
       "access_note": "Separado de BEO y compras corporativas. Dataset histórico hasta 2025 no equivale a feed vigente. Verificar acceso en cada corrida."
     },
     {
@@ -70,14 +70,14 @@
       "id": "uruguay_xxi",
       "name": "Uruguay XXI",
       "url": "https://www.uruguayxxi.gub.uy/es/quienes-somos/llamados-licitaciones/",
-      "coverage": "checked",
+      "coverage": "partial",
       "access_note": "Listado comercial específico verificado, con empleos que se excluyen. El ejemplo audiovisual CTI comprobado cerró 21/06/2026; no es lead abierto."
     },
     {
       "id": "tap",
       "name": "Tap — External RFPs",
       "url": "https://tap.co/guide/pitch-for-external-rfps",
-      "coverage": "not_checked",
+      "coverage": "blocked",
       "access_note": "Función para agencias, no workspaces de marcas anunciantes. No se ha confirmado que admita todas las especialidades/regiones de SOUTS ni que External RFPs sea gratis. No se encontró/verificó endpoint RSS/API/export. No hay cuenta ni integración configuradas."
     },
     {
@@ -139,6 +139,33 @@
   ],
   "opportunities": [
     {
+      "id": "7908947b0ffca7a89a94408e",
+      "title": "Consultancy to Develop and Produce an Accessible Multimedia Advocacy Campaign",
+      "buyer": "UNDP-BWA - BOTSWANA",
+      "reference": "",
+      "kind": "contract",
+      "vertical": "institutional",
+      "deadline": "2026-12-11",
+      "deadline_time": "00:59",
+      "deadline_timezone": "GMT -4.00",
+      "budget_text": "No publicado en los avisos primarios recuperados",
+      "fit": "Encargo audiovisual institucional de inclusión laboral de personas con discapacidad, potencialmente pertinente; no se acreditaron capacidades de accesibilidad ni ejecución en Botswana.",
+      "deliverables": "Activos multimedia plenamente accesibles para sensibilización, cambio de estereotipos e inclusión laboral, destinados a televisión, web y redes sociales. Cantidades, idiomas, geografía de producción y derechos pendientes del pliego.",
+      "requirements_evidence": "Presentación por portal Quantum y registro requerido. UNGM indica nivel Basic; UNDP confirma tipo Firm/Company. Extracción de documentos SharePoint falló403 del proveedor; estándares de accesibilidad, experiencia, restricciones territoriales y política IA no revisados.",
+      "eligibility": "unknown",
+      "eligibility_evidence": "Aviso confirma Firm/Company, beneficiario Botswana y registro Basic. País beneficiario no acredita admisión de empresa uruguaya. Registro Quantum/UNGM de SOUTS no confirmado; anexos no recuperados.",
+      "requirements_status": "pending",
+      "ai_policy": "unspecified",
+      "next_action": "Recuperar anexos públicos y conciliar hora/zona con documento oficial; verificar admisión Uruguay, registros y accesibilidad. No preparar propuesta ni crear cuenta sin autorización.",
+      "verified_on": "2026-12-09",
+      "score": null,
+      "total_score": null,
+      "source_url": "https://www.ungm.org/Public/Notice/323948",
+      "source_name": "UN Global Marketplace",
+      "status": "pending",
+      "ai_policy_label": "No explicitada; revisar bases"
+    },
+    {
       "id": "e98ed46f4efe7476a49c5f07",
       "title": "Llamado para Servicios de PR y Comunicación Corporativa",
       "buyer": "Uruguay XXI",
@@ -162,33 +189,6 @@
       "total_score": null,
       "source_url": "https://www.uruguayxxi.gub.uy/es/quienes-somos/llamados-licitaciones/llamado-para-servicios-de-pr-y-comunicacion-corporativa/",
       "source_name": "Uruguay XXI",
-      "status": "pending",
-      "ai_policy_label": "No explicitada; revisar bases"
-    },
-    {
-      "id": "7908947b0ffca7a89a94408e",
-      "title": "Consultancy to Develop and Produce an Accessible Multimedia Advocacy Campaign",
-      "buyer": "Pendiente de confirmar en ficha completa UNGM323948",
-      "reference": "",
-      "kind": "contract",
-      "vertical": "institutional",
-      "deadline": null,
-      "deadline_time": null,
-      "deadline_timezone": "unknown",
-      "budget_text": "No publicado en contenido primario recuperado",
-      "fit": "Potencial encargo audiovisual institucional sobre inclusión laboral de personas con discapacidad; accesibilidad y capacidades específicas de cumplimiento pendientes.",
-      "deliverables": "Producción de activos multimedia plenamente accesibles para sensibilización e inclusión de discapacidad en el trabajo, difundidos en televisión, web y redes. Cantidades, idiomas, geografía y derechos pendientes.",
-      "requirements_evidence": "Pliego y anexos no recuperados; faltan estándares de accesibilidad, experiencia, registros, licencias, IA y condiciones excluyentes.",
-      "eligibility": "unknown",
-      "eligibility_evidence": "Ficha parcial sin países proveedores admitidos ni registros. Beneficiario, comprador exacto y ejecución geográfica pendientes. No asumir elegibilidad uruguaya.",
-      "requirements_status": "pending",
-      "ai_policy": "unspecified",
-      "next_action": "Recuperar ficha completa y anexos públicos para identificar comprador, cierre exacto, territorio y elegibilidad antes de cualquier evaluación comercial.",
-      "verified_on": "2026-12-08",
-      "score": null,
-      "total_score": null,
-      "source_url": "https://www.ungm.org/Public/Notice/323948",
-      "source_name": "UN Global Marketplace",
       "status": "pending",
       "ai_policy_label": "No explicitada; revisar bases"
     },
@@ -355,6 +355,6 @@
       "ai_policy_label": "No explicitada; revisar bases"
     }
   ],
-  "content_hash": "d040f1958915087a2144e8682d62457f6a6f1014ab1860cb484bf4fa0891b36c",
-  "published_at": "2026-12-08T12:05:13.715721+00:00"
+  "content_hash": "c170ceaa94cf618863836bf3de98f130e3ccef53a0e3bace94f118926e5bf088",
+  "published_at": "2026-12-09T12:05:13.762254+00:00"
 }
