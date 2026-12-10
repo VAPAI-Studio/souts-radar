@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_scan_at": "2026-12-09T09:03:28.621475-03:00",
-  "total_in_ledger": 8,
+  "last_scan_at": "2026-12-10T09:03:39.870328-03:00",
+  "total_in_ledger": 10,
   "scoring": {
     "fit": 30,
     "profitability": 25,
@@ -35,7 +35,7 @@
       "id": "idb_corporate",
       "name": "BID — Compras corporativas",
       "url": "https://iadb.org/en/how-we-can-work-together/procurement/corporate-procurement/corporate-procurement-opportunities",
-      "coverage": "blocked",
+      "coverage": "partial",
       "access_note": "La página exige Supplier Registration Form para responder; no registrar al estudio automáticamente"
     },
     {
@@ -133,11 +133,65 @@
       "id": "anii_procurement",
       "name": "ANII — Compras",
       "url": "https://adquisiciones.anii.org.uy/vigentes/",
-      "coverage": "checked",
+      "coverage": "partial",
       "access_note": "HTTP 200 y título ANII - PORTAL DE COMPRAS Y CONVOCATORIAS verificados. Excluir empleos y separar de apoyos de innovación."
     }
   ],
   "opportunities": [
+    {
+      "id": "35cddfdd4eec76ad2dcde870",
+      "title": "Request for Quotation for Production of a Flagship Documentary and Integrated Multimedia Communications Package for the Africa Green Industrialization Initiative (AGII)",
+      "buyer": "UNOPS",
+      "reference": "",
+      "kind": "contract",
+      "vertical": "institutional",
+      "deadline": "2026-12-15",
+      "deadline_time": "07:00",
+      "deadline_timezone": "GMT 0.00",
+      "budget_text": "No publicado en aviso recuperado",
+      "fit": "Documental y paquete multimedia institucional para industrialización verde africana; pertinente al entregable audiovisual. No se confirmó capacidad de filmación local, idiomas o experiencia exigida.",
+      "deliverables": "Flagship Documentary and Integrated Multimedia Communications Package para Africa Green Industrialization Initiative; cantidades, duración, países de rodaje, idiomas y derechos pendientes de Schedule of Requirements.",
+      "requirements_evidence": "Registro Basic y respuesta mediante UNOPS eSourcing/UNGM. Se listan contrato, instrucciones, Schedule of Requirements y formularios RFQ_2026_65793; contenido no recuperado. Navegador devolvió403. No verificados experiencia, seguros, territorio o política IA.",
+      "eligibility": "unknown",
+      "eligibility_evidence": "Aviso indica múltiples países beneficiarios y registro Basic; no acredita países de proveedores admitidos. Exige registro UNOPS mediante UNGM y login para detalles completos; registros de SOUTS no confirmados. Anexos no recuperados.",
+      "requirements_status": "pending",
+      "ai_policy": "unspecified",
+      "next_action": "Recuperar anexos públicos RFQ_2026_65793 y verificar admisión Uruguay, producción en destino, requisitos y derechos antes de puntuar. No crear cuenta ni propuesta sin autorización.",
+      "verified_on": "2026-12-10",
+      "score": null,
+      "total_score": null,
+      "source_url": "https://www.ungm.org/Public/Notice/324882",
+      "source_name": "UN Global Marketplace",
+      "status": "pending",
+      "ai_policy_label": "No explicitada; revisar bases"
+    },
+    {
+      "id": "97c43e9218f2c6a308ba2d40",
+      "title": "Local Firm to Develop a Media Pack for Anti-Corruption Commission",
+      "buyer": "UNDP Maldives",
+      "reference": "UNDP-MDV-00436",
+      "kind": "contract",
+      "vertical": "institutional",
+      "deadline": "2026-12-22",
+      "deadline_time": "00:00",
+      "deadline_timezone": "GMT -4.00",
+      "budget_text": "No publicado en aviso recuperado",
+      "fit": "Recursos multimedia de comunicación institucional anticorrupción, pero requisito de firma local impide priorizar SOUTS.",
+      "deliverables": "ACC Media Pack: identidad visual complementaria, activos institucionales reutilizables/editables, recursos de prensa y materiales multimedia de sensibilización para estrategia2026-2030 en Maldivas.",
+      "requirements_evidence": "Empresa consultora local expresamente exigida; UNGM Basic y presentación Quantum. Experiencia, presupuesto y reglas IA de anexos no revisados. Sin evidencia de cumplimiento local por SOUTS.",
+      "eligibility": "ineligible",
+      "eligibility_evidence": "Título y descripción primaria exigen qualified local consultancy firm para UNDP Maldives/ACC. SOUTS está en Uruguay y no hay presencia local confirmada; no suponerla. Exclusión preventiva por requisito local explícito.",
+      "requirements_status": "failed",
+      "ai_policy": "unspecified",
+      "next_action": "Archivar por requisito de firma local; no contactar ni proponer presencia local no acreditada.",
+      "verified_on": "2026-12-10",
+      "score": null,
+      "total_score": null,
+      "source_url": "https://www.ungm.org/Public/Notice/325196",
+      "source_name": "UN Global Marketplace",
+      "status": "pending",
+      "ai_policy_label": "No explicitada; revisar bases"
+    },
     {
       "id": "7908947b0ffca7a89a94408e",
       "title": "Consultancy to Develop and Produce an Accessible Multimedia Advocacy Campaign",
@@ -355,6 +409,6 @@
       "ai_policy_label": "No explicitada; revisar bases"
     }
   ],
-  "content_hash": "c170ceaa94cf618863836bf3de98f130e3ccef53a0e3bace94f118926e5bf088",
-  "published_at": "2026-12-09T12:05:13.762254+00:00"
+  "content_hash": "793192cb4586ccf684308cb84ca15c5d601c194c7c2f64b4486808383b656b9c",
+  "published_at": "2026-12-10T12:05:14.425331+00:00"
 }
