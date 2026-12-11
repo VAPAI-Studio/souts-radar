@@ -274,33 +274,6 @@
       "ai_policy_label": "No explicitada; revisar bases"
     },
     {
-      "id": "978503a4b653e305767af578",
-      "title": "OSH-Request for Quotation: Production of 4 Human Impact Video Stories",
-      "buyer": "International Labour Organization (ILO)",
-      "reference": "rfx_15004_ROAP",
-      "kind": "contract",
-      "vertical": "institutional",
-      "deadline": "2026-12-11",
-      "deadline_time": "07:30",
-      "deadline_timezone": "GMT+01:00",
-      "budget_text": "No publicado en la ficha pública consultada",
-      "fit": "Producción de cuatro historias audiovisuales de impacto humano sobre seguridad y salud laboral; encaje por entregable institucional, condicionado a alcance, idioma y rodaje aún desconocidos.",
-      "deliverables": "Título oficial: producción de 4 Human Impact Video Stories. Beneficiario Sri Lanka. Duración, formatos, idiomas y fechas de producción no informados en la ficha recuperada.",
-      "requirements_evidence": "UNGM nivel Basic, presentación en Jaggaer antes del cierre y conformidad RFQ/anexos. Documentos visibles en ficha son guías de usuario; no acreditan requisitos técnicos ni política IA. Sin evidencia de cumplimiento por SOUTS.",
-      "eligibility": "unknown",
-      "eligibility_evidence": "Ficha indica Sri Lanka como país beneficiario y registro Basic; eso no acredita admisión de proveedor uruguayo. Oferta exige cumplir RFQ y anexos y presentarse en ILO e-Sourcing Jaggaer; no se verificaron ToR ni registro de SOUTS.",
-      "requirements_status": "pending",
-      "ai_policy": "unspecified",
-      "next_action": "Localizar ToR y anexos técnicos públicos de rfx_15004_ROAP y verificar países admitidos, rodaje en Sri Lanka, idiomas, experiencia mínima y política IA. Si requieren acceso autenticado, solicitar autorización antes de alta; no preparar oferta comercial sin estos filtros.",
-      "verified_on": "2026-12-04",
-      "score": null,
-      "total_score": null,
-      "source_url": "https://www.ungm.org/Public/Notice/323798",
-      "source_name": "UN Global Marketplace",
-      "status": "pending",
-      "ai_policy_label": "No explicitada; revisar bases"
-    },
-    {
       "id": "bc1c2cb3a1e4e80d049ca051",
       "title": "RFP 26-065 Paid Media Services_Pub.pdf",
       "buyer": "Inter-American Development Bank — Corporate Procurement",
@@ -350,6 +323,33 @@
       "score": null,
       "total_score": null,
       "source_url": "https://www.ungm.org/Public/Notice/323948",
+      "source_name": "UN Global Marketplace",
+      "status": "expired",
+      "ai_policy_label": "No explicitada; revisar bases"
+    },
+    {
+      "id": "978503a4b653e305767af578",
+      "title": "OSH-Request for Quotation: Production of 4 Human Impact Video Stories",
+      "buyer": "International Labour Organization (ILO)",
+      "reference": "rfx_15004_ROAP",
+      "kind": "contract",
+      "vertical": "institutional",
+      "deadline": "2026-12-11",
+      "deadline_time": "07:30",
+      "deadline_timezone": "GMT+01:00",
+      "budget_text": "No publicado en la ficha pública consultada",
+      "fit": "Producción de cuatro historias audiovisuales de impacto humano sobre seguridad y salud laboral; encaje por entregable institucional, condicionado a alcance, idioma y rodaje aún desconocidos.",
+      "deliverables": "Título oficial: producción de 4 Human Impact Video Stories. Beneficiario Sri Lanka. Duración, formatos, idiomas y fechas de producción no informados en la ficha recuperada.",
+      "requirements_evidence": "UNGM nivel Basic, presentación en Jaggaer antes del cierre y conformidad RFQ/anexos. Documentos visibles en ficha son guías de usuario; no acreditan requisitos técnicos ni política IA. Sin evidencia de cumplimiento por SOUTS.",
+      "eligibility": "unknown",
+      "eligibility_evidence": "Ficha indica Sri Lanka como país beneficiario y registro Basic; eso no acredita admisión de proveedor uruguayo. Oferta exige cumplir RFQ y anexos y presentarse en ILO e-Sourcing Jaggaer; no se verificaron ToR ni registro de SOUTS.",
+      "requirements_status": "pending",
+      "ai_policy": "unspecified",
+      "next_action": "Localizar ToR y anexos técnicos públicos de rfx_15004_ROAP y verificar países admitidos, rodaje en Sri Lanka, idiomas, experiencia mínima y política IA. Si requieren acceso autenticado, solicitar autorización antes de alta; no preparar oferta comercial sin estos filtros.",
+      "verified_on": "2026-12-04",
+      "score": null,
+      "total_score": null,
+      "source_url": "https://www.ungm.org/Public/Notice/323798",
       "source_name": "UN Global Marketplace",
       "status": "expired",
       "ai_policy_label": "No explicitada; revisar bases"
@@ -409,6 +409,6 @@
       "ai_policy_label": "No explicitada; revisar bases"
     }
   ],
-  "content_hash": "925bfdf5f74ac871cfbe729b3b870925c547a915a08ece945ebb7283dfecf05e",
-  "published_at": "2026-12-11T05:00:15.787090+00:00"
+  "content_hash": "4bfd87629c56bf1a0800e858bbe088f8d05fab6f74bfbff4e6dcdaf8d6ec0c54",
+  "published_at": "2026-12-11T06:30:15.814992+00:00"
 }
