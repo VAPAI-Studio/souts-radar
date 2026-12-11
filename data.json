@@ -193,33 +193,6 @@
       "ai_policy_label": "No explicitada; revisar bases"
     },
     {
-      "id": "7908947b0ffca7a89a94408e",
-      "title": "Consultancy to Develop and Produce an Accessible Multimedia Advocacy Campaign",
-      "buyer": "UNDP-BWA - BOTSWANA",
-      "reference": "",
-      "kind": "contract",
-      "vertical": "institutional",
-      "deadline": "2026-12-11",
-      "deadline_time": "00:59",
-      "deadline_timezone": "GMT -4.00",
-      "budget_text": "No publicado en los avisos primarios recuperados",
-      "fit": "Encargo audiovisual institucional de inclusión laboral de personas con discapacidad, potencialmente pertinente; no se acreditaron capacidades de accesibilidad ni ejecución en Botswana.",
-      "deliverables": "Activos multimedia plenamente accesibles para sensibilización, cambio de estereotipos e inclusión laboral, destinados a televisión, web y redes sociales. Cantidades, idiomas, geografía de producción y derechos pendientes del pliego.",
-      "requirements_evidence": "Presentación por portal Quantum y registro requerido. UNGM indica nivel Basic; UNDP confirma tipo Firm/Company. Extracción de documentos SharePoint falló403 del proveedor; estándares de accesibilidad, experiencia, restricciones territoriales y política IA no revisados.",
-      "eligibility": "unknown",
-      "eligibility_evidence": "Aviso confirma Firm/Company, beneficiario Botswana y registro Basic. País beneficiario no acredita admisión de empresa uruguaya. Registro Quantum/UNGM de SOUTS no confirmado; anexos no recuperados.",
-      "requirements_status": "pending",
-      "ai_policy": "unspecified",
-      "next_action": "Recuperar anexos públicos y conciliar hora/zona con documento oficial; verificar admisión Uruguay, registros y accesibilidad. No preparar propuesta ni crear cuenta sin autorización.",
-      "verified_on": "2026-12-09",
-      "score": null,
-      "total_score": null,
-      "source_url": "https://www.ungm.org/Public/Notice/323948",
-      "source_name": "UN Global Marketplace",
-      "status": "pending",
-      "ai_policy_label": "No explicitada; revisar bases"
-    },
-    {
       "id": "e98ed46f4efe7476a49c5f07",
       "title": "Llamado para Servicios de PR y Comunicación Corporativa",
       "buyer": "Uruguay XXI",
@@ -355,6 +328,33 @@
       "ai_policy_label": "No explicitada; revisar bases"
     },
     {
+      "id": "7908947b0ffca7a89a94408e",
+      "title": "Consultancy to Develop and Produce an Accessible Multimedia Advocacy Campaign",
+      "buyer": "UNDP-BWA - BOTSWANA",
+      "reference": "",
+      "kind": "contract",
+      "vertical": "institutional",
+      "deadline": "2026-12-11",
+      "deadline_time": "00:59",
+      "deadline_timezone": "GMT -4.00",
+      "budget_text": "No publicado en los avisos primarios recuperados",
+      "fit": "Encargo audiovisual institucional de inclusión laboral de personas con discapacidad, potencialmente pertinente; no se acreditaron capacidades de accesibilidad ni ejecución en Botswana.",
+      "deliverables": "Activos multimedia plenamente accesibles para sensibilización, cambio de estereotipos e inclusión laboral, destinados a televisión, web y redes sociales. Cantidades, idiomas, geografía de producción y derechos pendientes del pliego.",
+      "requirements_evidence": "Presentación por portal Quantum y registro requerido. UNGM indica nivel Basic; UNDP confirma tipo Firm/Company. Extracción de documentos SharePoint falló403 del proveedor; estándares de accesibilidad, experiencia, restricciones territoriales y política IA no revisados.",
+      "eligibility": "unknown",
+      "eligibility_evidence": "Aviso confirma Firm/Company, beneficiario Botswana y registro Basic. País beneficiario no acredita admisión de empresa uruguaya. Registro Quantum/UNGM de SOUTS no confirmado; anexos no recuperados.",
+      "requirements_status": "pending",
+      "ai_policy": "unspecified",
+      "next_action": "Recuperar anexos públicos y conciliar hora/zona con documento oficial; verificar admisión Uruguay, registros y accesibilidad. No preparar propuesta ni crear cuenta sin autorización.",
+      "verified_on": "2026-12-09",
+      "score": null,
+      "total_score": null,
+      "source_url": "https://www.ungm.org/Public/Notice/323948",
+      "source_name": "UN Global Marketplace",
+      "status": "expired",
+      "ai_policy_label": "No explicitada; revisar bases"
+    },
+    {
       "id": "815e0b5eb973b957968d8bfb",
       "title": "CONTRATACIÓN SERVICIO AUDIOVISUAL",
       "buyer": "Intendencia de Montevideo — Municipio F / Sala Lazaroff",
@@ -409,6 +409,6 @@
       "ai_policy_label": "No explicitada; revisar bases"
     }
   ],
-  "content_hash": "793192cb4586ccf684308cb84ca15c5d601c194c7c2f64b4486808383b656b9c",
-  "published_at": "2026-12-10T12:05:14.425331+00:00"
+  "content_hash": "925bfdf5f74ac871cfbe729b3b870925c547a915a08ece945ebb7283dfecf05e",
+  "published_at": "2026-12-11T05:00:15.787090+00:00"
 }
