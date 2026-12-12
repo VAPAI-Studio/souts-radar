@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_scan_at": "2026-12-11T09:03:41.691736-03:00",
-  "total_in_ledger": 14,
+  "last_scan_at": "2026-12-12T09:03:19.244994-03:00",
+  "total_in_ledger": 15,
   "scoring": {
     "fit": 30,
     "profitability": 25,
@@ -77,7 +77,7 @@
       "id": "tap",
       "name": "Tap — External RFPs",
       "url": "https://tap.co/guide/pitch-for-external-rfps",
-      "coverage": "not_checked",
+      "coverage": "blocked",
       "access_note": "Función para agencias, no workspaces de marcas anunciantes. No se ha confirmado que admita todas las especialidades/regiones de SOUTS ni que External RFPs sea gratis. No se encontró/verificó endpoint RSS/API/export. No hay cuenta ni integración configuradas."
     },
     {
@@ -138,6 +138,33 @@
     }
   ],
   "opportunities": [
+    {
+      "id": "90c184807688d1263b337be0",
+      "title": "201902/26 Desarrollo e implementación: ecosistema transmedia, plataforma wed",
+      "buyer": "UNDP-BOL - BOLIVIA",
+      "reference": "UNDP-BOL-00647,1",
+      "kind": "contract",
+      "vertical": "education",
+      "deadline": "2026-12-14",
+      "deadline_time": "13:00",
+      "deadline_timezone": "GMT -4.00",
+      "budget_text": "No publicado en avisos recuperados",
+      "fit": "Posible componente narrativo educativo transmedia afín al audiovisual; plataforma web/offline y logística presencial exceden capacidades confirmadas. No es oportunidad lista para oferta ni se presume encaje técnico completo.",
+      "deliverables": "Servicio especializado para desarrollo e implementación del Ecosistema Transmedia Ruta GRD, Plataforma Web y Aplicativo Offline-First de Caja de Herramientas Participativa Multiamenaza para Incendios y Sequías. Cantidad/formato audiovisual no detallados en aviso.",
+      "requirements_evidence": "Aviso requiere envío y consultas mediante Quantum; aclaraciones hasta cinco días antes del cierre. Duración130 días, inicio estimado diciembre2026, trabajo en Bolivia. Pendientes nacionalidades admitidas, experiencia, equipo, alcance técnico/audiovisual, licencias y política IA. Espejo primario https://procurement-notices.undp.org/view_negotiation.cfm?nego_id=52218 corrobora objeto y condiciones publicadas.",
+      "eligibility": "unknown",
+      "eligibility_evidence": "Bolivia es país beneficiario, no evidencia de admisión de empresa uruguaya. Registro Quantum requerido y no confirmado para SOUTS. Trabajo en La Paz con desplazamientos al interior. Pliego enlazado SharePoint redirige a login; no se autenticó ni se completó registro.",
+      "requirements_status": "pending",
+      "ai_policy": "unspecified",
+      "next_action": "Recuperar pliego público y confirmar admisión de firma uruguaya, componente audiovisual, exigencias de software/presencia y cierre en Quantum; mantener bloqueado sin puntaje, sin crear cuentas ni contactar.",
+      "verified_on": "2026-12-12",
+      "score": null,
+      "total_score": null,
+      "source_url": "https://www.ungm.org/Public/Notice/324192",
+      "source_name": "UN Global Marketplace",
+      "status": "pending",
+      "ai_policy_label": "No explicitada; revisar bases"
+    },
     {
       "id": "35cddfdd4eec76ad2dcde870",
       "title": "Request for Quotation for Production of a Flagship Documentary and Integrated Multimedia Communications Package for the Africa Green Industrialization Initiative (AGII)",
@@ -517,6 +544,6 @@
       "ai_policy_label": "No explicitada; revisar bases"
     }
   ],
-  "content_hash": "8978ad97a286c8678cde7aed5b2f7a78b0e14476476ccf3e90dddc792b3b29d9",
-  "published_at": "2026-12-11T12:05:05.473948+00:00"
+  "content_hash": "4495cb61ddff837ccb361bea14634f3502d1cb8361bd0972ef8186e016080580",
+  "published_at": "2026-12-12T12:05:05.359288+00:00"
 }
