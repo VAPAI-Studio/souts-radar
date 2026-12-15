@@ -193,33 +193,6 @@
       "ai_policy_label": "No explicitada; revisar bases"
     },
     {
-      "id": "88b5845ff9095441f3439620",
-      "title": "CONCORRÊNCIA NA FORMA ELETRÔNICA Nº 002/2026 – (RETIFICADO) - PROCESSO Nº 046/2026",
-      "buyer": "Fundação Educacional de Votuporanga",
-      "reference": "002/2026 - PROCESSO046/2026",
-      "kind": "contract",
-      "vertical": "advertising",
-      "deadline": "2026-12-15",
-      "deadline_time": "08:00",
-      "deadline_timezone": "America/Sao_Paulo",
-      "budget_text": "R$98.450,00 estimado grupo único, publicado en TDR",
-      "fit": "Producción publicitaria afín; logística presencial, personal/portafolio y habilitación Brasil no confirmados.",
-      "deliverables": "Creación, captación, edición y finalización de videos y fotografías para campañas FEV, incluyendo equipo, transporte, hospedaje, audio y animación gráfica. Votuporanga/SP.",
-      "requirements_evidence": "Edital/TDR exigen producción con captación y fotografía, estilo/maquillaje, portafolio y calificación profesional; cesión integral patrimonial, entrega bruto en HD/nube, gastos de desplazamiento incluidos. ANCINE cuando aplicable. Extracción del PDF incompleta para cláusulas de participación; no conclusión de elegibilidad.",
-      "eligibility": "unknown",
-      "eligibility_evidence": "No se verificó admisión de empresa uruguaya. Modelos piden CNPJ/CPF; registro BLL, condiciones fiscales y eventual ANCINE pendientes, no presumidos.",
-      "requirements_status": "pending",
-      "ai_policy": "unspecified",
-      "next_action": "Confirmar última rectificación en PNCP/BLL y leer participación y anexos completos. Sin registro ni contacto; mantener pendiente sin puntaje.",
-      "verified_on": "2026-12-14",
-      "score": null,
-      "total_score": null,
-      "source_url": "https://www.unifev.edu.br/portalunifev2/SuEdi/pub/23373/50367.pdf",
-      "source_name": "br_public_discovery",
-      "status": "pending",
-      "ai_policy_label": "No explicitada; revisar bases"
-    },
-    {
       "id": "97c43e9218f2c6a308ba2d40",
       "title": "Local Firm to Develop a Media Pack for Anti-Corruption Commission",
       "buyer": "UNDP Maldives",
@@ -378,6 +351,33 @@
       "total_score": null,
       "source_url": "https://www.ungm.org/Public/Notice/324882",
       "source_name": "UN Global Marketplace",
+      "status": "expired",
+      "ai_policy_label": "No explicitada; revisar bases"
+    },
+    {
+      "id": "88b5845ff9095441f3439620",
+      "title": "CONCORRÊNCIA NA FORMA ELETRÔNICA Nº 002/2026 – (RETIFICADO) - PROCESSO Nº 046/2026",
+      "buyer": "Fundação Educacional de Votuporanga",
+      "reference": "002/2026 - PROCESSO046/2026",
+      "kind": "contract",
+      "vertical": "advertising",
+      "deadline": "2026-12-15",
+      "deadline_time": "08:00",
+      "deadline_timezone": "America/Sao_Paulo",
+      "budget_text": "R$98.450,00 estimado grupo único, publicado en TDR",
+      "fit": "Producción publicitaria afín; logística presencial, personal/portafolio y habilitación Brasil no confirmados.",
+      "deliverables": "Creación, captación, edición y finalización de videos y fotografías para campañas FEV, incluyendo equipo, transporte, hospedaje, audio y animación gráfica. Votuporanga/SP.",
+      "requirements_evidence": "Edital/TDR exigen producción con captación y fotografía, estilo/maquillaje, portafolio y calificación profesional; cesión integral patrimonial, entrega bruto en HD/nube, gastos de desplazamiento incluidos. ANCINE cuando aplicable. Extracción del PDF incompleta para cláusulas de participación; no conclusión de elegibilidad.",
+      "eligibility": "unknown",
+      "eligibility_evidence": "No se verificó admisión de empresa uruguaya. Modelos piden CNPJ/CPF; registro BLL, condiciones fiscales y eventual ANCINE pendientes, no presumidos.",
+      "requirements_status": "pending",
+      "ai_policy": "unspecified",
+      "next_action": "Confirmar última rectificación en PNCP/BLL y leer participación y anexos completos. Sin registro ni contacto; mantener pendiente sin puntaje.",
+      "verified_on": "2026-12-14",
+      "score": null,
+      "total_score": null,
+      "source_url": "https://www.unifev.edu.br/portalunifev2/SuEdi/pub/23373/50367.pdf",
+      "source_name": "br_public_discovery",
       "status": "expired",
       "ai_policy_label": "No explicitada; revisar bases"
     },
@@ -598,6 +598,6 @@
       "ai_policy_label": "No explicitada; revisar bases"
     }
   ],
-  "content_hash": "d7a5e71b85c03b5bdd86525bcdfc51b5541e5b19fba7aea5019067cac1923d07",
-  "published_at": "2026-12-15T03:00:05.580697+00:00"
+  "content_hash": "c76c944f0c85c0a39e51c574c422b5c100f8ee70873f103391a50f6d9cb4fe8c",
+  "published_at": "2026-12-15T11:00:05.719329+00:00"
 }
