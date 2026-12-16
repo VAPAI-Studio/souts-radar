@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_scan_at": "2026-12-15T09:03:13.900874-03:00",
+  "last_scan_at": "2026-12-16T09:02:22.763598-03:00",
   "total_in_ledger": 18,
   "scoring": {
     "fit": 30,
@@ -151,13 +151,13 @@
       "budget_text": "No publicado en ficha pública",
       "fit": "Producción institucional afín; no presumir equipo ni ejecución presencial en Egipto.",
       "deliverables": "Videos cortos y campaña social sobre cambio climático, salud pública y movilidad humana; cantidades y formatos no publicados en ficha.",
-      "requirements_evidence": "No revisión del pliego completo. Pendientes países admitidos, idiomas, rodaje local, experiencia, derechos y política IA.",
+      "requirements_evidence": "Ficha remite al portal de proveedores IOM para detalles y respuesta; no acceso autenticado ni revisión del pliego completo. Pendientes países admitidos, idiomas, rodaje local, experiencia, derechos y política IA.",
       "eligibility": "unknown",
       "eligibility_evidence": "Egipto beneficiario no acredita admisión uruguaya; ficha indica registro Basic, no confirmado para SOUTS.",
       "requirements_status": "pending",
       "ai_policy": "unspecified",
-      "next_action": "Obtener TDR público y comprobar elegibilidad uruguaya, logística, registros, derechos e IA. Mantener bloqueado sin contactar.",
-      "verified_on": "2026-12-15",
+      "next_action": "Obtener TDR público y comprobar elegibilidad uruguaya, logística, registros, derechos e IA. Mantener bloqueado sin contactar ni crear cuenta.",
+      "verified_on": "2026-12-16",
       "score": null,
       "total_score": null,
       "source_url": "https://www.ungm.org/Public/Notice/324940",
@@ -178,13 +178,13 @@
       "budget_text": "No publicado en ficha pública",
       "fit": "Servicio audiovisual institucional afín; capacidad de rodaje en Kenya no confirmada.",
       "deliverables": "Acuerdo de largo plazo para fotografía y videografía; volúmenes, formatos y lugares no detallados en ficha.",
-      "requirements_evidence": "Pendientes TDR, cobertura geográfica, presencialidad, experiencia, registro, derechos y restricciones IA. Instrucciones públicas enlazadas en ficha pero no leídas hoy.",
+      "requirements_evidence": "Descarga de instrucciones UNGM enlazada en ficha falló http_error. Pendientes TDR, países admitidos, presencialidad, experiencia, registro, derechos y restricciones IA.",
       "eligibility": "unknown",
-      "eligibility_evidence": "Kenya es beneficiario, no prueba de admisión de firma uruguaya. Instrucciones de UNGM enlazadas, sin requisitos completos revisados ni registros SOUTS confirmados.",
+      "eligibility_evidence": "Kenya es beneficiario, no prueba de admisión de firma uruguaya. No requisitos completos revisados ni registros SOUTS confirmados.",
       "requirements_status": "pending",
       "ai_policy": "unspecified",
-      "next_action": "Leer instrucciones y pliego público; comprobar admisión uruguaya, ejecución local, registros y política IA antes de puntuar. No crear cuenta ni contactar.",
-      "verified_on": "2026-12-15",
+      "next_action": "Obtener instrucciones y pliego público; comprobar admisión uruguaya, ejecución local, registros e IA antes de puntuar. No crear cuenta ni contactar.",
+      "verified_on": "2026-12-16",
       "score": null,
       "total_score": null,
       "source_url": "https://www.ungm.org/Public/Notice/325126",
@@ -625,6 +625,6 @@
       "ai_policy_label": "No explicitada; revisar bases"
     }
   ],
-  "content_hash": "35626697f59bfa2d411f521eb6c5dfe3f9be0bc66af818ebccb8021b6fae0225",
-  "published_at": "2026-12-15T12:05:15.802509+00:00"
+  "content_hash": "c8b2504ebfd30e0d326e0c122dc06024b68e3caef98dc9b1c7dee27675a09d40",
+  "published_at": "2026-12-16T12:05:05.809950+00:00"
 }
