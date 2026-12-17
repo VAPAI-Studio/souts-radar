@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_scan_at": "2026-12-17T09:03:23.889676-03:00",
+  "last_scan_at": "2026-12-17T16:46:23.246233-03:00",
   "total_in_ledger": 19,
   "scoring": {
     "fit": 30,
@@ -21,7 +21,7 @@
       "id": "arce",
       "name": "Compras Estatales / ARCE",
       "url": "https://www.comprasestatales.gub.uy/consultas/buscar",
-      "coverage": "partial",
+      "coverage": "not_checked",
       "access_note": "Verificar pliego y RUPE, cuya finalización no está confirmada"
     },
     {
@@ -35,21 +35,21 @@
       "id": "idb_corporate",
       "name": "BID — Compras corporativas",
       "url": "https://iadb.org/en/how-we-can-work-together/procurement/corporate-procurement/corporate-procurement-opportunities",
-      "coverage": "partial",
+      "coverage": "not_checked",
       "access_note": "La página exige Supplier Registration Form para responder; no registrar al estudio automáticamente"
     },
     {
       "id": "idb_projects",
       "name": "BID — proyectos y BEO",
       "url": "https://www.iadb.org/en/how-we-can-work-together/procurement/procurement-projects/procurement-notices",
-      "coverage": "partial",
+      "coverage": "not_checked",
       "access_note": "Separado de BEO y compras corporativas. Dataset histórico hasta 2025 no equivale a feed vigente. Verificar acceso en cada corrida."
     },
     {
       "id": "world_bank",
       "name": "Banco Mundial — Business Opportunities",
       "url": "https://projects.worldbank.org/en/projects-operations/opportunities",
-      "coverage": "partial",
+      "coverage": "not_checked",
       "access_note": "Comprador suele ser ejecutor local, no el Banco Mundial. Plazo se rige por lugar y pliego; verificar países/proveedores y alcance presencial"
     },
     {
@@ -70,14 +70,14 @@
       "id": "uruguay_xxi",
       "name": "Uruguay XXI",
       "url": "https://www.uruguayxxi.gub.uy/es/quienes-somos/llamados-licitaciones/",
-      "coverage": "partial",
+      "coverage": "not_checked",
       "access_note": "Listado comercial específico verificado, con empleos que se excluyen. El ejemplo audiovisual CTI comprobado cerró 21/06/2026; no es lead abierto."
     },
     {
       "id": "tap",
       "name": "Tap — External RFPs",
       "url": "https://tap.co/guide/pitch-for-external-rfps",
-      "coverage": "blocked",
+      "coverage": "not_checked",
       "access_note": "Función para agencias, no workspaces de marcas anunciantes. No se ha confirmado que admita todas las especialidades/regiones de SOUTS ni que External RFPs sea gratis. No se encontró/verificó endpoint RSS/API/export. No hay cuenta ni integración configuradas."
     },
     {
@@ -126,14 +126,14 @@
       "id": "acau_procurement",
       "name": "ACAU — Servicios",
       "url": "https://www.acau.gub.uy/innovaportal/v/130/1/acau/llamados.html",
-      "coverage": "partial",
+      "coverage": "not_checked",
       "access_note": "Listado oficial indexado verificado, incluye históricos cerrados. Separado de fondos/IP. HTTP directo falló en una prueba; mantener cobertura honesta."
     },
     {
       "id": "anii_procurement",
       "name": "ANII — Compras",
       "url": "https://adquisiciones.anii.org.uy/vigentes/",
-      "coverage": "partial",
+      "coverage": "not_checked",
       "access_note": "HTTP 200 y título ANII - PORTAL DE COMPRAS Y CONVOCATORIAS verificados. Excluir empleos y separar de apoyos de innovación."
     }
   ],
@@ -166,6 +166,33 @@
       "ai_policy_label": "No explicitada; revisar bases"
     },
     {
+      "id": "90c184807688d1263b337be0",
+      "title": "201902/26 Desarrollo e implementación: ecosistema transmedia, plataforma wed",
+      "buyer": "UNDP-BOL - BOLIVIA",
+      "reference": "UNDP-BOL-00647,1",
+      "kind": "contract",
+      "vertical": "education",
+      "deadline": "2026-12-23",
+      "deadline_time": "13:00",
+      "deadline_timezone": "unknown",
+      "budget_text": "No publicado en avisos públicos",
+      "fit": "Posible narrativa educativa audiovisual; software y logística en Bolivia exceden capacidades confirmadas.",
+      "deliverables": "Ecosistema Transmedia Ruta GRD, Plataforma Web y Aplicativo Offline-First para herramientas participativas multiamenaza incendios/sequías; cantidades audiovisuales no detalladas.",
+      "requirements_evidence": "130 días calendario, inicio estimado diciembre2026. Consultas por Quantum hasta5 días antes del cierre. Pendientes pliego/consorcios, países admitidos, software, equipo, derechos e IA. No se accedió anexos SharePoint en esta corrida.",
+      "eligibility": "unknown",
+      "eligibility_evidence": "Bolivia beneficiario no acredita admisión de empresa uruguaya. Quantum requerido, no confirmado para SOUTS; trabajo La Paz con desplazamientos. Aclaración legal de consorcios mencionada; contenido del anexo no revisado.",
+      "requirements_status": "pending",
+      "ai_policy": "unspecified",
+      "next_action": "Recuperar anexos públicos y aclaración legal; verificar firma uruguaya, componente audiovisual y zona definitiva en Quantum sin crear cuentas ni contactar.",
+      "verified_on": "2026-12-17",
+      "score": null,
+      "total_score": null,
+      "source_url": "https://www.ungm.org/Public/Notice/324192",
+      "source_name": "UN Global Marketplace",
+      "status": "pending",
+      "ai_policy_label": "No explicitada; revisar bases"
+    },
+    {
       "id": "8cd467f16527d421c48c1e10",
       "title": "Procurement of Long-Term Agreement Services for Photography and Videography (2026/619/620)",
       "buyer": "FAO",
@@ -188,33 +215,6 @@
       "score": null,
       "total_score": null,
       "source_url": "https://www.ungm.org/Public/Notice/325126",
-      "source_name": "UN Global Marketplace",
-      "status": "pending",
-      "ai_policy_label": "No explicitada; revisar bases"
-    },
-    {
-      "id": "90c184807688d1263b337be0",
-      "title": "201902/26 Desarrollo e implementación: ecosistema transmedia, plataforma wed",
-      "buyer": "UNDP-BOL - BOLIVIA",
-      "reference": "UNDP-BOL-00647,1",
-      "kind": "contract",
-      "vertical": "education",
-      "deadline": "2026-12-23",
-      "deadline_time": "13:00",
-      "deadline_timezone": "unknown",
-      "budget_text": "No publicado en avisos públicos",
-      "fit": "Posible narrativa educativa audiovisual; software y logística en Bolivia exceden capacidades confirmadas.",
-      "deliverables": "Ecosistema Transmedia Ruta GRD, Plataforma Web y Aplicativo Offline-First para herramientas participativas multiamenaza incendios/sequías; cantidades audiovisuales no detalladas.",
-      "requirements_evidence": "130 días calendario, inicio estimado diciembre2026. Consultas por Quantum hasta5 días antes del cierre. Pendientes pliego/consorcios, países admitidos, software, equipo, derechos e IA. No se accedió anexos SharePoint en esta corrida.",
-      "eligibility": "unknown",
-      "eligibility_evidence": "Bolivia beneficiario no acredita admisión de empresa uruguaya. Quantum requerido, no confirmado para SOUTS; trabajo La Paz con desplazamientos. Aclaración legal de consorcios mencionada; contenido del anexo no revisado.",
-      "requirements_status": "pending",
-      "ai_policy": "unspecified",
-      "next_action": "Recuperar anexos públicos y aclaración legal; verificar firma uruguaya, componente audiovisual y zona definitiva en Quantum sin crear cuentas ni contactar.",
-      "verified_on": "2026-12-14",
-      "score": null,
-      "total_score": null,
-      "source_url": "https://www.ungm.org/Public/Notice/324192",
       "source_name": "UN Global Marketplace",
       "status": "pending",
       "ai_policy_label": "No explicitada; revisar bases"
@@ -652,6 +652,6 @@
       "ai_policy_label": "No explicitada; revisar bases"
     }
   ],
-  "content_hash": "9b4db086d6dfa479347eb797f031f307276da2419795bc4d9b03f44a1e15c35e",
-  "published_at": "2026-12-17T12:05:05.538642+00:00"
+  "content_hash": "b2d732f1749c82feac675be945726bae0f45d2374a68590d6d1fba261c33d01a",
+  "published_at": "2026-12-17T19:50:15.259563+00:00"
 }
