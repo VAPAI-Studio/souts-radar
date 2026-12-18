@@ -193,33 +193,6 @@
       "ai_policy_label": "No explicitada; revisar bases"
     },
     {
-      "id": "8cd467f16527d421c48c1e10",
-      "title": "Procurement of Long-Term Agreement Services for Photography and Videography (2026/619/620)",
-      "buyer": "FAO",
-      "reference": "2026/FRKEN/FRKEN/139295",
-      "kind": "contract",
-      "vertical": "institutional",
-      "deadline": "2026-12-18",
-      "deadline_time": "12:00",
-      "deadline_timezone": "GMT+03:00",
-      "budget_text": "No publicado en ficha pública",
-      "fit": "Servicio audiovisual institucional afín; capacidad de rodaje en Kenya no confirmada.",
-      "deliverables": "Acuerdo de largo plazo para fotografía y videografía; volúmenes, formatos y lugares no detallados en ficha.",
-      "requirements_evidence": "Instrucciones UNGM document2158315 enlazadas en ficha fallaron403. Pendientes TDR, países admitidos, presencialidad, experiencia, registro, derechos e IA.",
-      "eligibility": "unknown",
-      "eligibility_evidence": "Kenya es beneficiario, no prueba de admisión de firma uruguaya. Sin revisión de requisitos completos ni registros SOUTS confirmados.",
-      "requirements_status": "pending",
-      "ai_policy": "unspecified",
-      "next_action": "Obtener pliego público y comprobar admisión uruguaya, ejecución local, registros e IA antes de puntuar; sin crear cuenta ni contactar.",
-      "verified_on": "2026-12-17",
-      "score": null,
-      "total_score": null,
-      "source_url": "https://www.ungm.org/Public/Notice/325126",
-      "source_name": "UN Global Marketplace",
-      "status": "pending",
-      "ai_policy_label": "No explicitada; revisar bases"
-    },
-    {
       "id": "97c43e9218f2c6a308ba2d40",
       "title": "Local Firm to Develop a Media Pack for Anti-Corruption Commission",
       "buyer": "UNDP Maldives",
@@ -298,6 +271,33 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00483160",
       "source_name": "Banco Mundial — Business Opportunities",
       "status": "pending",
+      "ai_policy_label": "No explicitada; revisar bases"
+    },
+    {
+      "id": "8cd467f16527d421c48c1e10",
+      "title": "Procurement of Long-Term Agreement Services for Photography and Videography (2026/619/620)",
+      "buyer": "FAO",
+      "reference": "2026/FRKEN/FRKEN/139295",
+      "kind": "contract",
+      "vertical": "institutional",
+      "deadline": "2026-12-18",
+      "deadline_time": "12:00",
+      "deadline_timezone": "GMT+03:00",
+      "budget_text": "No publicado en ficha pública",
+      "fit": "Servicio audiovisual institucional afín; capacidad de rodaje en Kenya no confirmada.",
+      "deliverables": "Acuerdo de largo plazo para fotografía y videografía; volúmenes, formatos y lugares no detallados en ficha.",
+      "requirements_evidence": "Instrucciones UNGM document2158315 enlazadas en ficha fallaron403. Pendientes TDR, países admitidos, presencialidad, experiencia, registro, derechos e IA.",
+      "eligibility": "unknown",
+      "eligibility_evidence": "Kenya es beneficiario, no prueba de admisión de firma uruguaya. Sin revisión de requisitos completos ni registros SOUTS confirmados.",
+      "requirements_status": "pending",
+      "ai_policy": "unspecified",
+      "next_action": "Obtener pliego público y comprobar admisión uruguaya, ejecución local, registros e IA antes de puntuar; sin crear cuenta ni contactar.",
+      "verified_on": "2026-12-17",
+      "score": null,
+      "total_score": null,
+      "source_url": "https://www.ungm.org/Public/Notice/325126",
+      "source_name": "UN Global Marketplace",
+      "status": "expired",
       "ai_policy_label": "No explicitada; revisar bases"
     },
     {
@@ -652,6 +652,6 @@
       "ai_policy_label": "No explicitada; revisar bases"
     }
   ],
-  "content_hash": "d6e33ce0ff1698190e0b3aa65074bd2c69e103e0a9f8b1ac5ba4fc7c9267d90e",
-  "published_at": "2026-12-18T03:00:05.527494+00:00"
+  "content_hash": "804ce391b2afa276bd27637f1637db241986ba97e5e25f4d068537b9a1210e07",
+  "published_at": "2026-12-18T09:00:15.859924+00:00"
 }
