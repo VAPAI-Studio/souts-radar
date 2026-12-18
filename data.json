@@ -301,33 +301,6 @@
       "ai_policy_label": "No explicitada; revisar bases"
     },
     {
-      "id": "72a9587c941fe7cddd4a9017",
-      "title": "Hiring of Media Communication Firm",
-      "buyer": "Sindh Social Protection Authority, Social Protection Department, Government of Sindh",
-      "reference": "PK-SPA-573567-NC-RFB",
-      "kind": "contract",
-      "vertical": "institutional",
-      "deadline": "2026-12-17",
-      "deadline_time": "11:30",
-      "deadline_timezone": "unknown",
-      "budget_text": "No publicado; Rs.5,000 corresponde a compra opcional del pliego, no presupuesto. Aviso permite descarga gratuita.",
-      "fit": "Diseño creativo, producción multimedia y ejecución de campañas de protección social. Encaje audiovisual parcial; coordinación de medios y ejecución en Pakistán no confirmadas para SOUTS.",
-      "deliverables": "Integrated creative design, multimedia production, campaign execution and media coordination services para prioridades SSPDS en Sindh, Pakistán. Volúmenes y cronograma técnico pendientes del pliego.",
-      "requirements_evidence": "RFB de servicios no consultoría, un sobre; ofertas físicas en Karachi, declaración Bid-Securing obligatoria y divulgación de beneficial ownership del adjudicatario. Pliego en inglés; reunión previa03/12/2026 presentada como recomendada. Experiencia, registros y cumplimiento SOUTS no acreditados. Restricciones IA no publicadas en aviso consultado.",
-      "eligibility": "conditional",
-      "eligibility_evidence": "Aviso primario indica national competitive procurement abierto a eligible Bidders según Procurement Regulations, sin confirmar por sí solo admisión de empresa uruguaya. Entrega física obligatoria en Karachi y sin electronic bidding. Requisitos de país, registros y experiencia pendientes del pliego específico.",
-      "requirements_status": "pending",
-      "ai_policy": "unspecified",
-      "next_action": "Localizar pliego gratuito del ejecutor y verificar admisión extranjera, registros, experiencia, idiomas, presencia local, presupuesto y política IA. No pagar ni comprometer representación o entrega física sin autorización.",
-      "verified_on": "2026-12-05",
-      "score": null,
-      "total_score": null,
-      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484382",
-      "source_name": "Banco Mundial — Business Opportunities",
-      "status": "pending",
-      "ai_policy_label": "No explicitada; revisar bases"
-    },
-    {
       "id": "70cb0499cd9b6714f53f43c6",
       "title": "Hiring of Firm for Communication for Advocacy & Demand Creation (IPF-Activity # 4.1 & 4.3) Development / Digitalization of IEC Material on PHC Covering UHC Communication & its dissemination through Social & Electronic Media - and for SHCC on awareness",
       "buyer": "National Health Support Program Sindh",
@@ -571,6 +544,33 @@
       "ai_policy_label": "No explicitada; revisar bases"
     },
     {
+      "id": "72a9587c941fe7cddd4a9017",
+      "title": "Hiring of Media Communication Firm",
+      "buyer": "Sindh Social Protection Authority, Social Protection Department, Government of Sindh",
+      "reference": "PK-SPA-573567-NC-RFB",
+      "kind": "contract",
+      "vertical": "institutional",
+      "deadline": "2026-12-17",
+      "deadline_time": "11:30",
+      "deadline_timezone": "unknown",
+      "budget_text": "No publicado; Rs.5,000 corresponde a compra opcional del pliego, no presupuesto. Aviso permite descarga gratuita.",
+      "fit": "Diseño creativo, producción multimedia y ejecución de campañas de protección social. Encaje audiovisual parcial; coordinación de medios y ejecución en Pakistán no confirmadas para SOUTS.",
+      "deliverables": "Integrated creative design, multimedia production, campaign execution and media coordination services para prioridades SSPDS en Sindh, Pakistán. Volúmenes y cronograma técnico pendientes del pliego.",
+      "requirements_evidence": "RFB de servicios no consultoría, un sobre; ofertas físicas en Karachi, declaración Bid-Securing obligatoria y divulgación de beneficial ownership del adjudicatario. Pliego en inglés; reunión previa03/12/2026 presentada como recomendada. Experiencia, registros y cumplimiento SOUTS no acreditados. Restricciones IA no publicadas en aviso consultado.",
+      "eligibility": "conditional",
+      "eligibility_evidence": "Aviso primario indica national competitive procurement abierto a eligible Bidders según Procurement Regulations, sin confirmar por sí solo admisión de empresa uruguaya. Entrega física obligatoria en Karachi y sin electronic bidding. Requisitos de país, registros y experiencia pendientes del pliego específico.",
+      "requirements_status": "pending",
+      "ai_policy": "unspecified",
+      "next_action": "Localizar pliego gratuito del ejecutor y verificar admisión extranjera, registros, experiencia, idiomas, presencia local, presupuesto y política IA. No pagar ni comprometer representación o entrega física sin autorización.",
+      "verified_on": "2026-12-05",
+      "score": null,
+      "total_score": null,
+      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484382",
+      "source_name": "Banco Mundial — Business Opportunities",
+      "status": "expired",
+      "ai_policy_label": "No explicitada; revisar bases"
+    },
+    {
       "id": "978503a4b653e305767af578",
       "title": "OSH-Request for Quotation: Production of 4 Human Impact Video Stories",
       "buyer": "International Labour Organization (ILO)",
@@ -652,6 +652,6 @@
       "ai_policy_label": "No explicitada; revisar bases"
     }
   ],
-  "content_hash": "b2d732f1749c82feac675be945726bae0f45d2374a68590d6d1fba261c33d01a",
-  "published_at": "2026-12-17T19:50:15.259563+00:00"
+  "content_hash": "d6e33ce0ff1698190e0b3aa65074bd2c69e103e0a9f8b1ac5ba4fc7c9267d90e",
+  "published_at": "2026-12-18T03:00:05.527494+00:00"
 }
