@@ -274,33 +274,6 @@
       "ai_policy_label": "No explicitada; revisar bases"
     },
     {
-      "id": "e98ed46f4efe7476a49c5f07",
-      "title": "Llamado para Servicios de PR y Comunicación Corporativa",
-      "buyer": "Uruguay XXI",
-      "reference": "",
-      "kind": "contract",
-      "vertical": "institutional",
-      "deadline": "2026-12-18",
-      "deadline_time": null,
-      "deadline_timezone": "unknown",
-      "budget_text": "No publicado; solicita cotización en pesos uruguayos desagregando IVA y cotización adicional por ciudad para San Pablo, Madrid y Miami.",
-      "fit": "Descartado del seguimiento comercial audiovisual: el pliego compra PR, clipping y comunicación corporativa, no producción audiovisual. La mención de medios audiovisuales se refiere a monitoreo.",
-      "deliverables": "Gacetillas/comunicados/notas web estimadas5 al mes; clipping diario; reportes por acción, trimestrales, anual y mensual; plan de comunicación y apoyo en prensa de eventos nacionales. Monitoreo internacional prioritario región, Madrid, Barcelona y Miami.",
-      "requirements_evidence": "Trayectoria mínima5 años local y red internacional verificable excluyentes. Cumplimiento SOUTS desconocido. Informes editables/exportables y respeto derechos de terceros. Sin restricción IA explícita en ficha.",
-      "eligibility": "conditional",
-      "eligibility_evidence": "Exige al menos5 años de trayectoria en mercado local y capacidad internacional de prensa mediante red propia, alianza o acuerdos verificables. No acreditados para SOUTS. No se presume RUPE finalizado.",
-      "requirements_status": "pending",
-      "ai_policy": "unspecified",
-      "next_action": "Archivar por falta de entregable audiovisual; no invertir preparación de propuesta de PR ni asumir capacidades o alianzas no confirmadas.",
-      "verified_on": "2026-12-08",
-      "score": null,
-      "total_score": null,
-      "source_url": "https://www.uruguayxxi.gub.uy/es/quienes-somos/llamados-licitaciones/llamado-para-servicios-de-pr-y-comunicacion-corporativa/",
-      "source_name": "Uruguay XXI",
-      "status": "pending",
-      "ai_policy_label": "No explicitada; revisar bases"
-    },
-    {
       "id": "b12c6b64f43ea38bea92968d",
       "title": "Conception, production et multiplication des supports et des outils de communication PFSR",
       "buyer": "Gouvernement de la République de Madagascar — Projet Filets de Sécurité et de Résilience Composante 3; organismo contractual exacto pendiente",
@@ -598,6 +571,33 @@
       "ai_policy_label": "No explicitada; revisar bases"
     },
     {
+      "id": "e98ed46f4efe7476a49c5f07",
+      "title": "Llamado para Servicios de PR y Comunicación Corporativa",
+      "buyer": "Uruguay XXI",
+      "reference": "",
+      "kind": "contract",
+      "vertical": "institutional",
+      "deadline": "2026-12-18",
+      "deadline_time": null,
+      "deadline_timezone": "unknown",
+      "budget_text": "No publicado; solicita cotización en pesos uruguayos desagregando IVA y cotización adicional por ciudad para San Pablo, Madrid y Miami.",
+      "fit": "Descartado del seguimiento comercial audiovisual: el pliego compra PR, clipping y comunicación corporativa, no producción audiovisual. La mención de medios audiovisuales se refiere a monitoreo.",
+      "deliverables": "Gacetillas/comunicados/notas web estimadas5 al mes; clipping diario; reportes por acción, trimestrales, anual y mensual; plan de comunicación y apoyo en prensa de eventos nacionales. Monitoreo internacional prioritario región, Madrid, Barcelona y Miami.",
+      "requirements_evidence": "Trayectoria mínima5 años local y red internacional verificable excluyentes. Cumplimiento SOUTS desconocido. Informes editables/exportables y respeto derechos de terceros. Sin restricción IA explícita en ficha.",
+      "eligibility": "conditional",
+      "eligibility_evidence": "Exige al menos5 años de trayectoria en mercado local y capacidad internacional de prensa mediante red propia, alianza o acuerdos verificables. No acreditados para SOUTS. No se presume RUPE finalizado.",
+      "requirements_status": "pending",
+      "ai_policy": "unspecified",
+      "next_action": "Archivar por falta de entregable audiovisual; no invertir preparación de propuesta de PR ni asumir capacidades o alianzas no confirmadas.",
+      "verified_on": "2026-12-08",
+      "score": null,
+      "total_score": null,
+      "source_url": "https://www.uruguayxxi.gub.uy/es/quienes-somos/llamados-licitaciones/llamado-para-servicios-de-pr-y-comunicacion-corporativa/",
+      "source_name": "Uruguay XXI",
+      "status": "expired",
+      "ai_policy_label": "No explicitada; revisar bases"
+    },
+    {
       "id": "72a9587c941fe7cddd4a9017",
       "title": "Hiring of Media Communication Firm",
       "buyer": "Sindh Social Protection Authority, Social Protection Department, Government of Sindh",
@@ -706,6 +706,6 @@
       "ai_policy_label": "No explicitada; revisar bases"
     }
   ],
-  "content_hash": "936c4141e043313bd01205395b0c80af3af5cf30b5199c836fa5ae6adbf21d0f",
-  "published_at": "2026-12-18T12:05:05.590468+00:00"
+  "content_hash": "689f2716fdbd56b5b69df3fd6ef19e01dc5fa0af039a89bc6a072236fab0a374",
+  "published_at": "2026-12-19T03:00:15.325372+00:00"
 }
