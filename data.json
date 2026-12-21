@@ -274,33 +274,6 @@
       "ai_policy_label": "No explicitada; revisar bases"
     },
     {
-      "id": "c22371afb4c0c7c9fa5c6bbf",
-      "title": "Multimedia Campaign to Build Support for Expansion and Closing the equity gap in Access to Quality Early Childhood Education and Care - Including creative, production, media placement",
-      "buyer": "UNICEF",
-      "reference": "LRPS-2026- 9207695",
-      "kind": "contract",
-      "vertical": "education",
-      "deadline": "2026-12-21",
-      "deadline_time": "12:00",
-      "deadline_timezone": "GMT+02:00",
-      "budget_text": "No publicado en ficha o Q&A revisados; cotización en MKD sin IVA y medios separados según Q&A",
-      "fit": "Componente audiovisual educativo afín, pero contrato integrado y lead local obligatorio no permiten recomendar como venta directa a SOUTS.",
-      "deliverables": "Campaña integrada de educación inicial con estrategia/creatividad, video master, contenido digital, compra de medios, activación pública y apoyo conferencia Skopje2027; componentes sujetos a fondos deben cotizarse igualmente.",
-      "requirements_evidence": "Q&A primario exige oferta de alcance completo, no solo video: campaña, producción, medios, activación, conferencia y medición. Tres referencias con cartas; versiones macedonio/albanés/inglés; consentimiento y safeguarding para menores. Capacidad, lead local y documentación no confirmados. TDR y RFP completos no revisados; IA pendiente. Consultas cerraron14/12 17:00.",
-      "eligibility": "conditional",
-      "eligibility_evidence": "Q&A2163278 del15/12 v2, respuesta1: llamado para empresa nacional; empresa extranjera solo puede participar como socio de producción/especialista subcontratado de lead elegible registrado en Macedonia del Norte. SOUTS no tiene lead local confirmado; no elegible para oferta independiente bajo esta aclaración.",
-      "requirements_status": "pending",
-      "ai_policy": "unspecified",
-      "next_action": "Mantener bloqueado como posible subcontratación únicamente; no buscar ni contactar socios sin autorización. Revisar TDR y plazo/zona si existe lead local confirmado.",
-      "verified_on": "2026-12-19",
-      "score": null,
-      "total_score": null,
-      "source_url": "https://ungm.org/Public/Notice/324496",
-      "source_name": "UN Global Marketplace",
-      "status": "pending",
-      "ai_policy_label": "No explicitada; revisar bases"
-    },
-    {
       "id": "90c184807688d1263b337be0",
       "title": "201902/26 Desarrollo e implementación: ecosistema transmedia, plataforma wed",
       "buyer": "UNDP-BOL - BOLIVIA",
@@ -404,6 +377,33 @@
       "score": null,
       "total_score": null,
       "source_url": "https://www.ungm.org/Public/Notice/324940",
+      "source_name": "UN Global Marketplace",
+      "status": "expired",
+      "ai_policy_label": "No explicitada; revisar bases"
+    },
+    {
+      "id": "c22371afb4c0c7c9fa5c6bbf",
+      "title": "Multimedia Campaign to Build Support for Expansion and Closing the equity gap in Access to Quality Early Childhood Education and Care - Including creative, production, media placement",
+      "buyer": "UNICEF",
+      "reference": "LRPS-2026- 9207695",
+      "kind": "contract",
+      "vertical": "education",
+      "deadline": "2026-12-21",
+      "deadline_time": "12:00",
+      "deadline_timezone": "GMT+02:00",
+      "budget_text": "No publicado en ficha o Q&A revisados; cotización en MKD sin IVA y medios separados según Q&A",
+      "fit": "Componente audiovisual educativo afín, pero contrato integrado y lead local obligatorio no permiten recomendar como venta directa a SOUTS.",
+      "deliverables": "Campaña integrada de educación inicial con estrategia/creatividad, video master, contenido digital, compra de medios, activación pública y apoyo conferencia Skopje2027; componentes sujetos a fondos deben cotizarse igualmente.",
+      "requirements_evidence": "Q&A primario exige oferta de alcance completo, no solo video: campaña, producción, medios, activación, conferencia y medición. Tres referencias con cartas; versiones macedonio/albanés/inglés; consentimiento y safeguarding para menores. Capacidad, lead local y documentación no confirmados. TDR y RFP completos no revisados; IA pendiente. Consultas cerraron14/12 17:00.",
+      "eligibility": "conditional",
+      "eligibility_evidence": "Q&A2163278 del15/12 v2, respuesta1: llamado para empresa nacional; empresa extranjera solo puede participar como socio de producción/especialista subcontratado de lead elegible registrado en Macedonia del Norte. SOUTS no tiene lead local confirmado; no elegible para oferta independiente bajo esta aclaración.",
+      "requirements_status": "pending",
+      "ai_policy": "unspecified",
+      "next_action": "Mantener bloqueado como posible subcontratación únicamente; no buscar ni contactar socios sin autorización. Revisar TDR y plazo/zona si existe lead local confirmado.",
+      "verified_on": "2026-12-19",
+      "score": null,
+      "total_score": null,
+      "source_url": "https://ungm.org/Public/Notice/324496",
       "source_name": "UN Global Marketplace",
       "status": "expired",
       "ai_policy_label": "No explicitada; revisar bases"
@@ -814,6 +814,6 @@
       "ai_policy_label": "No explicitada; revisar bases"
     }
   ],
-  "content_hash": "4e62eb54406f60f2a185af058ff42bc3a9de23c53ac2b75fd62769630684e792",
-  "published_at": "2026-12-21T03:00:16.020135+00:00"
+  "content_hash": "56f29095812d18dc25a1bfd08687ffc22f79043ffe62b911f6ba86113dce1226",
+  "published_at": "2026-12-21T10:00:15.906697+00:00"
 }
