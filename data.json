@@ -220,33 +220,6 @@
       "ai_policy_label": "No explicitada; revisar bases"
     },
     {
-      "id": "6f9e1456449313b14bb5e1f6",
-      "title": "Short Video Production and Social Media Campaign on Climate Change, Public Healt",
-      "buyer": "IOM",
-      "reference": "30000038305",
-      "kind": "contract",
-      "vertical": "institutional",
-      "deadline": "2026-12-21",
-      "deadline_time": "10:20",
-      "deadline_timezone": "GMT 0.00",
-      "budget_text": "No publicado en ficha pública",
-      "fit": "Producción institucional audiovisual afín; no se presume ejecución presencial en Egipto.",
-      "deliverables": "Videos cortos y campaña social sobre cambio climático, salud pública y movilidad humana; cantidades no publicadas en ficha.",
-      "requirements_evidence": "Ficha sin anexos técnicos públicos recuperados. Pendientes países, idiomas, ejecución local, experiencia, derechos e IA.",
-      "eligibility": "unknown",
-      "eligibility_evidence": "Egipto beneficiario no acredita admisión uruguaya; Basic indicado, registro SOUTS no confirmado.",
-      "requirements_status": "pending",
-      "ai_policy": "unspecified",
-      "next_action": "Localizar TDR público y comprobar elegibilidad/logística/registros/IA antes de puntuar, sin contactar.",
-      "verified_on": "2026-12-19",
-      "score": null,
-      "total_score": null,
-      "source_url": "https://www.ungm.org/Public/Notice/324940",
-      "source_name": "UN Global Marketplace",
-      "status": "pending",
-      "ai_policy_label": "No explicitada; revisar bases"
-    },
-    {
       "id": "563f6c22cfc2ea39f1d92b49",
       "title": "RFQ Co-Hanoi KORP Production of three animated videos based on career guidance booklets under the ILO–Korea Youth Employment Project",
       "buyer": "ILO",
@@ -406,6 +379,33 @@
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00483160",
       "source_name": "Banco Mundial — Business Opportunities",
       "status": "pending",
+      "ai_policy_label": "No explicitada; revisar bases"
+    },
+    {
+      "id": "6f9e1456449313b14bb5e1f6",
+      "title": "Short Video Production and Social Media Campaign on Climate Change, Public Healt",
+      "buyer": "IOM",
+      "reference": "30000038305",
+      "kind": "contract",
+      "vertical": "institutional",
+      "deadline": "2026-12-21",
+      "deadline_time": "10:20",
+      "deadline_timezone": "GMT 0.00",
+      "budget_text": "No publicado en ficha pública",
+      "fit": "Producción institucional audiovisual afín; no se presume ejecución presencial en Egipto.",
+      "deliverables": "Videos cortos y campaña social sobre cambio climático, salud pública y movilidad humana; cantidades no publicadas en ficha.",
+      "requirements_evidence": "Ficha sin anexos técnicos públicos recuperados. Pendientes países, idiomas, ejecución local, experiencia, derechos e IA.",
+      "eligibility": "unknown",
+      "eligibility_evidence": "Egipto beneficiario no acredita admisión uruguaya; Basic indicado, registro SOUTS no confirmado.",
+      "requirements_status": "pending",
+      "ai_policy": "unspecified",
+      "next_action": "Localizar TDR público y comprobar elegibilidad/logística/registros/IA antes de puntuar, sin contactar.",
+      "verified_on": "2026-12-19",
+      "score": null,
+      "total_score": null,
+      "source_url": "https://www.ungm.org/Public/Notice/324940",
+      "source_name": "UN Global Marketplace",
+      "status": "expired",
       "ai_policy_label": "No explicitada; revisar bases"
     },
     {
@@ -814,6 +814,6 @@
       "ai_policy_label": "No explicitada; revisar bases"
     }
   ],
-  "content_hash": "69ba50c2d4956ba624c66df2d2e2e4ade8fb2b01c10a34dcc7b742d00c3154e3",
-  "published_at": "2026-12-20T12:10:15.355840+00:00"
+  "content_hash": "4e62eb54406f60f2a185af058ff42bc3a9de23c53ac2b75fd62769630684e792",
+  "published_at": "2026-12-21T03:00:16.020135+00:00"
 }
