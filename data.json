@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_scan_at": "2026-12-21T09:04:16.740085-03:00",
+  "last_scan_at": "2026-12-22T10:13:48.916674-03:00",
   "total_in_ledger": 26,
   "scoring": {
     "fit": 30,
@@ -133,11 +133,38 @@
       "id": "anii_procurement",
       "name": "ANII — Compras",
       "url": "https://adquisiciones.anii.org.uy/vigentes/",
-      "coverage": "checked",
+      "coverage": "partial",
       "access_note": "HTTP 200 y título ANII - PORTAL DE COMPRAS Y CONVOCATORIAS verificados. Excluir empleos y separar de apoyos de innovación."
     }
   ],
   "opportunities": [
+    {
+      "id": "46a86a7c7c52720b045e5cd4",
+      "title": "Request for Quotation for Production of a Flagship Documentary and Integrated Multimedia Communications Package for the Africa Green Industrialization Initiative (AGII)",
+      "buyer": "UNOPS",
+      "reference": "RFQ/2026/65793",
+      "kind": "contract",
+      "vertical": "institutional",
+      "deadline": "2026-12-30",
+      "deadline_time": "07:00",
+      "deadline_timezone": "GMT+00:00",
+      "budget_text": "No publicado en ficha/anexos revisados; propuesta financiera detallada requerida.",
+      "fit": "Documental institucional, motion graphics y multimedia afines al entregable audiovisual. Rodaje auténtico en ocho países, experiencia y equipo no confirmados para SOUTS; no prometer capacidad continental.",
+      "deliverables": "Ocho meses: rodaje4K en Benín, Egipto, Etiopía, Ghana, Mauritania, Marruecos, Zambia y Zimbabwe; documental45–50min, cuatro cortos8–15min,20 videos sociales,10 entrevistas destacadas,30 fotos, trailer y lanzamiento; subtítulos inglés/francés/árabe/portugués, brutos y editables.",
+      "requirements_evidence": "Sección II https://www.ungm.org/Public/Notice/DownloadDocument?noticeId=324882&documentId=2156817 leída: licencia pertinente, mínimo5años experiencia institucional, documental largo y logística multinacional; seis roles con títulos/certificaciones y3–7años experiencia; dos referencias, permisos, consentimiento, seguros y derechos al comitente. Sección I https://www.ungm.org/Public/Notice/DownloadDocument?noticeId=324882&documentId=2156816 leída; Tender Particulars pendientes. Ningún requisito de SOUTS acreditado. IA no mencionada en documentos revisados, política final pendiente.",
+      "eligibility": "conditional",
+      "eligibility_evidence": "Sección I art3 permite entidades legales de cualquier nacionalidad salvo excepciones en Tender Particulars, pendientes de acceso. UNGM exige registro UNOPS/eSourcing, estado SOUTS no confirmado. Asociaciones permitidas, sin socios ni capacidad local confirmados.",
+      "requirements_status": "pending",
+      "ai_policy": "unspecified",
+      "next_action": "Revisar aclaraciones23/12 y Tender Particulars mediante acceso autorizado; contrastar experiencia, seis roles, portfolio, seguros y logística antes de decidir. No registrar ni presentar sin permiso.",
+      "verified_on": "2026-12-22",
+      "score": null,
+      "total_score": null,
+      "source_url": "https://www.ungm.org/Public/Notice/324882",
+      "source_name": "UN Global Marketplace",
+      "status": "pending",
+      "ai_policy_label": "No explicitada; revisar bases"
+    },
     {
       "id": "563f6c22cfc2ea39f1d92b49",
       "title": "RFQ Co-Hanoi KORP Production of three animated videos based on career guidance booklets under the ILO–Korea Youth Employment Project",
@@ -459,33 +486,6 @@
       "total_score": null,
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00483172",
       "source_name": "Banco Mundial — Business Opportunities",
-      "status": "expired",
-      "ai_policy_label": "No explicitada; revisar bases"
-    },
-    {
-      "id": "46a86a7c7c52720b045e5cd4",
-      "title": "Request for Quotation for Production of a Flagship Documentary and Integrated Multimedia Communications Package for the Africa Green Industrialization Initiative (AGII)",
-      "buyer": "UNOPS",
-      "reference": "RFQ/2026/65793",
-      "kind": "contract",
-      "vertical": "institutional",
-      "deadline": "2026-12-15",
-      "deadline_time": "07:00",
-      "deadline_timezone": "GMT+00:00",
-      "budget_text": "No publicado en ficha pública",
-      "fit": "Documental/comunicación institucional afín, pero ejecución y recursos no confirmados y plazo vencido.",
-      "deliverables": "Documental insignia y paquete multimedia integrado para AGII; alcance completo en anexos no revisados.",
-      "requirements_evidence": "Respuesta obligatoria UNOPS eSourcing. Anexos Instructions/Schedule of Requirements enlazados pero no leídos hoy. Vencido, no puntuar.",
-      "eligibility": "unknown",
-      "eligibility_evidence": "Ficha exige registro vendor UNOPS en UNGM y sesión para detalles completos. No confirmado para SOUTS; países beneficiarios no acreditan admisión uruguaya.",
-      "requirements_status": "pending",
-      "ai_policy": "unspecified",
-      "next_action": "Archivar por vencimiento; reconsiderar solo ante prórroga o reapertura primaria. No contactar ni ofertar.",
-      "verified_on": "2026-12-15",
-      "score": null,
-      "total_score": null,
-      "source_url": "https://www.ungm.org/Public/Notice/324882",
-      "source_name": "UN Global Marketplace",
       "status": "expired",
       "ai_policy_label": "No explicitada; revisar bases"
     },
@@ -841,6 +841,6 @@
       "ai_policy_label": "No explicitada; revisar bases"
     }
   ],
-  "content_hash": "2cae25f5b975f6d5c3457155a5b9ddd869118fb34b5cae62e169c5a205aaa24f",
-  "published_at": "2026-12-22T13:10:17.553246+00:00"
+  "content_hash": "1c6dda595e0c234112374529143fc9e4ee70762d57179260541544bcfc86f63a",
+  "published_at": "2026-12-22T13:15:15.339566+00:00"
 }
