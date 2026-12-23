@@ -301,33 +301,6 @@
       "ai_policy_label": "No explicitada; revisar bases"
     },
     {
-      "id": "b12c6b64f43ea38bea92968d",
-      "title": "Conception, production et multiplication des supports et des outils de communication PFSR",
-      "buyer": "Gouvernement de la République de Madagascar — Projet Filets de Sécurité et de Résilience Composante 3; organismo contractual exacto pendiente",
-      "reference": "MG-MPS-546432-GO-RFB",
-      "kind": "contract",
-      "vertical": "institutional",
-      "deadline": "2026-12-22",
-      "deadline_time": "10:00",
-      "deadline_timezone": "unknown",
-      "budget_text": "No publicado en extracto primario consultado",
-      "fit": "Posible comunicación institucional; no se ha confirmado producción de video/animación frente a impresión u otros soportes. Pendiente antes de recomendar.",
-      "deliverables": "Acuerdo marco para diseño, producción y multiplicación de soportes y herramientas de comunicación PFSR. Componente audiovisual, lotes, volúmenes y alcance técnico pendientes.",
-      "requirements_evidence": "Aviso parcial confirma Invitation for Bids / Request for Bids y proyecto P179466. Sin anexos revisados: garantías, experiencia, registros, derechos y política IA pendientes.",
-      "eligibility": "unknown",
-      "eligibility_evidence": "Sin pliego completo ni condiciones de proveedores extranjeros verificadas; no asumir admisión de empresa uruguaya. Ejecución Madagascar, idioma del aviso francés.",
-      "requirements_status": "pending",
-      "ai_policy": "unspecified",
-      "next_action": "Abrir aviso completo y dossier para comprobar si hay lote audiovisual, comprador contractual, cierre con zona horaria y admisión internacional; descartar si solo impresión.",
-      "verified_on": "2026-12-08",
-      "score": null,
-      "total_score": null,
-      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00483160",
-      "source_name": "Banco Mundial — Business Opportunities",
-      "status": "pending",
-      "ai_policy_label": "No explicitada; revisar bases"
-    },
-    {
       "id": "6f9e1456449313b14bb5e1f6",
       "title": "Short Video Production and Social Media Campaign on Climate Change, Public Healt",
       "buyer": "IOM",
@@ -733,6 +706,33 @@
       "ai_policy_label": "No explicitada; revisar bases"
     },
     {
+      "id": "b12c6b64f43ea38bea92968d",
+      "title": "Conception, production et multiplication des supports et des outils de communication PFSR",
+      "buyer": "Gouvernement de la République de Madagascar — Projet Filets de Sécurité et de Résilience Composante 3; organismo contractual exacto pendiente",
+      "reference": "MG-MPS-546432-GO-RFB",
+      "kind": "contract",
+      "vertical": "institutional",
+      "deadline": "2026-12-22",
+      "deadline_time": "10:00",
+      "deadline_timezone": "unknown",
+      "budget_text": "No publicado en extracto primario consultado",
+      "fit": "Posible comunicación institucional; no se ha confirmado producción de video/animación frente a impresión u otros soportes. Pendiente antes de recomendar.",
+      "deliverables": "Acuerdo marco para diseño, producción y multiplicación de soportes y herramientas de comunicación PFSR. Componente audiovisual, lotes, volúmenes y alcance técnico pendientes.",
+      "requirements_evidence": "Aviso parcial confirma Invitation for Bids / Request for Bids y proyecto P179466. Sin anexos revisados: garantías, experiencia, registros, derechos y política IA pendientes.",
+      "eligibility": "unknown",
+      "eligibility_evidence": "Sin pliego completo ni condiciones de proveedores extranjeros verificadas; no asumir admisión de empresa uruguaya. Ejecución Madagascar, idioma del aviso francés.",
+      "requirements_status": "pending",
+      "ai_policy": "unspecified",
+      "next_action": "Abrir aviso completo y dossier para comprobar si hay lote audiovisual, comprador contractual, cierre con zona horaria y admisión internacional; descartar si solo impresión.",
+      "verified_on": "2026-12-08",
+      "score": null,
+      "total_score": null,
+      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00483160",
+      "source_name": "Banco Mundial — Business Opportunities",
+      "status": "expired",
+      "ai_policy_label": "No explicitada; revisar bases"
+    },
+    {
       "id": "72a9587c941fe7cddd4a9017",
       "title": "Hiring of Media Communication Firm",
       "buyer": "Sindh Social Protection Authority, Social Protection Department, Government of Sindh",
@@ -841,6 +841,6 @@
       "ai_policy_label": "No explicitada; revisar bases"
     }
   ],
-  "content_hash": "1c6dda595e0c234112374529143fc9e4ee70762d57179260541544bcfc86f63a",
-  "published_at": "2026-12-22T13:15:15.339566+00:00"
+  "content_hash": "0eca401c2d37160d8ca7e368fe78c7ed95abaa077782521444b8f762212a6cd2",
+  "published_at": "2026-12-23T13:10:14.851113+00:00"
 }
