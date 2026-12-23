@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_scan_at": "2026-12-22T10:13:48.916674-03:00",
-  "total_in_ledger": 26,
+  "last_scan_at": "2026-12-23T10:12:21.383794-03:00",
+  "total_in_ledger": 27,
   "scoring": {
     "fit": 30,
     "profitability": 25,
@@ -138,6 +138,33 @@
     }
   ],
   "opportunities": [
+    {
+      "id": "8a2e2dddc90e59b34c9bdb9a",
+      "title": "54_2026_AGENCIA CREATIVA ANII 2027",
+      "buyer": "ANII",
+      "reference": "54_2026",
+      "kind": "contract",
+      "vertical": "advertising",
+      "deadline": "2027-02-01",
+      "deadline_time": "14:00",
+      "deadline_timezone": "unknown",
+      "budget_text": "No publicado en ficha consultada; anexos pendientes",
+      "fit": "Comunicación publicitaria de ciencia, tecnología e innovación afín a branded content y divulgación audiovisual. La ficha no confirma volumen audiovisual y pide acompañamiento estratégico creativo integral; capacidad integral de SOUTS no acreditada.",
+      "deliverables": "Acompañar al equipo de Comunicación de ANII como socio estratégico y creativo durante 2027, con comunicación que muestre el valor de ciencia, tecnología e innovación para el desarrollo del país. Cantidades, piezas audiovisuales y alcance contractual detallado no publicados en texto de ficha consultado.",
+      "requirements_evidence": "Ficha requiere agencia de publicidad o de comunicación. Portal permite consultas y ofertas y exige datos veraces; no se utilizó formulario. Pliego, experiencia, portfolio, certificados, derechos, alcance geográfico y condiciones IA pendientes. No se acreditó cumplimiento de SOUTS.",
+      "eligibility": "unknown",
+      "eligibility_evidence": "La ficha oficial requiere agencia de publicidad o comunicación; no publica en texto extraído países admitidos, registros ni experiencia excluyente. Elegibilidad de empresa uruguaya y documentación de SOUTS pendientes de pliego. No presumir RUPE completado.",
+      "requirements_status": "pending",
+      "ai_policy": "unspecified",
+      "next_action": "Recuperar y revisar pliego/anexos de proceso 241, confirmar entregables audiovisuales, presupuesto, elegibilidad, requisitos de agencia y política IA; preparar checklist interno antes del cierre de consultas 15/01/2027 14:00, sin enviar consultas ni propuestas sin autorización.",
+      "verified_on": "2026-12-23",
+      "score": null,
+      "total_score": null,
+      "source_url": "https://adquisiciones.anii.org.uy/proceso/?pc=241",
+      "source_name": "ANII — Compras",
+      "status": "pending",
+      "ai_policy_label": "No explicitada; revisar bases"
+    },
     {
       "id": "46a86a7c7c52720b045e5cd4",
       "title": "Request for Quotation for Production of a Flagship Documentary and Integrated Multimedia Communications Package for the Africa Green Industrialization Initiative (AGII)",
@@ -841,6 +868,6 @@
       "ai_policy_label": "No explicitada; revisar bases"
     }
   ],
-  "content_hash": "0eca401c2d37160d8ca7e368fe78c7ed95abaa077782521444b8f762212a6cd2",
-  "published_at": "2026-12-23T13:10:14.851113+00:00"
+  "content_hash": "2843f6fc52c418cdbf2095c61d5f8921f29c06d539af253b3e605d66ebfcef3b",
+  "published_at": "2026-12-23T13:15:15.489017+00:00"
 }
