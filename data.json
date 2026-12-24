@@ -301,33 +301,6 @@
       "ai_policy_label": "No explicitada; revisar bases"
     },
     {
-      "id": "90c184807688d1263b337be0",
-      "title": "201902/26 Desarrollo e implementación: ecosistema transmedia, plataforma wed",
-      "buyer": "UNDP-BOL - BOLIVIA",
-      "reference": "UNDP-BOL-00647,1",
-      "kind": "contract",
-      "vertical": "education",
-      "deadline": "2026-12-23",
-      "deadline_time": "13:00",
-      "deadline_timezone": "unknown",
-      "budget_text": "No publicado en avisos públicos",
-      "fit": "Posible narrativa educativa audiovisual; software y logística en Bolivia exceden capacidades confirmadas.",
-      "deliverables": "Ecosistema Transmedia Ruta GRD, Plataforma Web y Aplicativo Offline-First para herramientas participativas multiamenaza incendios/sequías; cantidades audiovisuales no detalladas.",
-      "requirements_evidence": "130 días calendario, inicio estimado diciembre2026. Consultas por Quantum hasta5 días antes del cierre. Pendientes pliego/consorcios, países admitidos, software, equipo, derechos e IA. No se accedió anexos SharePoint en esta corrida.",
-      "eligibility": "unknown",
-      "eligibility_evidence": "Bolivia beneficiario no acredita admisión de empresa uruguaya. Quantum requerido, no confirmado para SOUTS; trabajo La Paz con desplazamientos. Aclaración legal de consorcios mencionada; contenido del anexo no revisado.",
-      "requirements_status": "pending",
-      "ai_policy": "unspecified",
-      "next_action": "Recuperar anexos públicos y aclaración legal; verificar firma uruguaya, componente audiovisual y zona definitiva en Quantum sin crear cuentas ni contactar.",
-      "verified_on": "2026-12-17",
-      "score": null,
-      "total_score": null,
-      "source_url": "https://www.ungm.org/Public/Notice/324192",
-      "source_name": "UN Global Marketplace",
-      "status": "pending",
-      "ai_policy_label": "No explicitada; revisar bases"
-    },
-    {
       "id": "6f9e1456449313b14bb5e1f6",
       "title": "Short Video Production and Social Media Campaign on Climate Change, Public Healt",
       "buyer": "IOM",
@@ -458,6 +431,33 @@
       "score": null,
       "total_score": null,
       "source_url": "https://www.ungm.org/Public/Notice/325126",
+      "source_name": "UN Global Marketplace",
+      "status": "expired",
+      "ai_policy_label": "No explicitada; revisar bases"
+    },
+    {
+      "id": "90c184807688d1263b337be0",
+      "title": "201902/26 Desarrollo e implementación: ecosistema transmedia, plataforma wed",
+      "buyer": "UNDP-BOL - BOLIVIA",
+      "reference": "UNDP-BOL-00647,1",
+      "kind": "contract",
+      "vertical": "education",
+      "deadline": "2026-12-23",
+      "deadline_time": "13:00",
+      "deadline_timezone": "unknown",
+      "budget_text": "No publicado en avisos públicos",
+      "fit": "Posible narrativa educativa audiovisual; software y logística en Bolivia exceden capacidades confirmadas.",
+      "deliverables": "Ecosistema Transmedia Ruta GRD, Plataforma Web y Aplicativo Offline-First para herramientas participativas multiamenaza incendios/sequías; cantidades audiovisuales no detalladas.",
+      "requirements_evidence": "130 días calendario, inicio estimado diciembre2026. Consultas por Quantum hasta5 días antes del cierre. Pendientes pliego/consorcios, países admitidos, software, equipo, derechos e IA. No se accedió anexos SharePoint en esta corrida.",
+      "eligibility": "unknown",
+      "eligibility_evidence": "Bolivia beneficiario no acredita admisión de empresa uruguaya. Quantum requerido, no confirmado para SOUTS; trabajo La Paz con desplazamientos. Aclaración legal de consorcios mencionada; contenido del anexo no revisado.",
+      "requirements_status": "pending",
+      "ai_policy": "unspecified",
+      "next_action": "Recuperar anexos públicos y aclaración legal; verificar firma uruguaya, componente audiovisual y zona definitiva en Quantum sin crear cuentas ni contactar.",
+      "verified_on": "2026-12-17",
+      "score": null,
+      "total_score": null,
+      "source_url": "https://www.ungm.org/Public/Notice/324192",
       "source_name": "UN Global Marketplace",
       "status": "expired",
       "ai_policy_label": "No explicitada; revisar bases"
@@ -868,6 +868,6 @@
       "ai_policy_label": "No explicitada; revisar bases"
     }
   ],
-  "content_hash": "2843f6fc52c418cdbf2095c61d5f8921f29c06d539af253b3e605d66ebfcef3b",
-  "published_at": "2026-12-23T13:15:15.489017+00:00"
+  "content_hash": "d504b107f3c5ab9dc1ed2b65920155d5a2f6080cba2aafb0c2f94fb117ecca20",
+  "published_at": "2026-12-24T03:00:15.335551+00:00"
 }
