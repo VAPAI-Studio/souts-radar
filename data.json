@@ -382,33 +382,6 @@
       "ai_policy_label": "No explicitada; revisar bases"
     },
     {
-      "id": "65eeb3d3bd93011933e15983",
-      "title": "RfQ26/03422: EDMITE/Provision of Unlimited Live Streaming Services for CEC",
-      "buyer": "UNDP",
-      "reference": "UNDP-MDA-01168",
-      "kind": "contract",
-      "vertical": "institutional",
-      "deadline": "2026-12-28",
-      "deadline_time": "09:30",
-      "deadline_timezone": "GMT-05:00",
-      "budget_text": "No publicado en ficha pública",
-      "fit": "Audiovisual institucional recurrente; streaming y operación local no confirmados para SOUTS.",
-      "deliverables": "Streaming ilimitado de eventos Comisión Electoral Central durante2027 bajo suscripción mensual fija; volumen/SLA no detallados.",
-      "requirements_evidence": "Oferta exclusivamente Quantum. Ficha lista secciones1–3 y anexos1–3 sin contenido técnico recuperado; sin login/registro/suscripción.",
-      "eligibility": "unknown",
-      "eligibility_evidence": "Moldova beneficiario no acredita países de oferentes. Basic y Quantum exigidos, registro SOUTS/admisión uruguaya no confirmados.",
-      "requirements_status": "pending",
-      "ai_policy": "unspecified",
-      "next_action": "Obtener anexos1–3, verificar ejecución local, países, equipos, idiomas, experiencia e IA; mantener bloqueado.",
-      "verified_on": "2026-12-20",
-      "score": null,
-      "total_score": null,
-      "source_url": "https://www.ungm.org/Public/Notice/326009",
-      "source_name": "UN Global Marketplace",
-      "status": "pending",
-      "ai_policy_label": "No explicitada; revisar bases"
-    },
-    {
       "id": "f92a06b0598c5e11748531c5",
       "title": "RE-ADVERTISEMENT Production of a documentary showcasing the journey of Community Health Workers from training to service delivery in Zimbabwe",
       "buyer": "UNICEF",
@@ -539,6 +512,33 @@
       "score": null,
       "total_score": null,
       "source_url": "https://www.ungm.org/Public/Notice/325526",
+      "source_name": "UN Global Marketplace",
+      "status": "expired",
+      "ai_policy_label": "No explicitada; revisar bases"
+    },
+    {
+      "id": "65eeb3d3bd93011933e15983",
+      "title": "RfQ26/03422: EDMITE/Provision of Unlimited Live Streaming Services for CEC",
+      "buyer": "UNDP",
+      "reference": "UNDP-MDA-01168",
+      "kind": "contract",
+      "vertical": "institutional",
+      "deadline": "2026-12-28",
+      "deadline_time": "09:30",
+      "deadline_timezone": "GMT-05:00",
+      "budget_text": "No publicado en ficha pública",
+      "fit": "Audiovisual institucional recurrente; streaming y operación local no confirmados para SOUTS.",
+      "deliverables": "Streaming ilimitado de eventos Comisión Electoral Central durante2027 bajo suscripción mensual fija; volumen/SLA no detallados.",
+      "requirements_evidence": "Oferta exclusivamente Quantum. Ficha lista secciones1–3 y anexos1–3 sin contenido técnico recuperado; sin login/registro/suscripción.",
+      "eligibility": "unknown",
+      "eligibility_evidence": "Moldova beneficiario no acredita países de oferentes. Basic y Quantum exigidos, registro SOUTS/admisión uruguaya no confirmados.",
+      "requirements_status": "pending",
+      "ai_policy": "unspecified",
+      "next_action": "Obtener anexos1–3, verificar ejecución local, países, equipos, idiomas, experiencia e IA; mantener bloqueado.",
+      "verified_on": "2026-12-20",
+      "score": null,
+      "total_score": null,
+      "source_url": "https://www.ungm.org/Public/Notice/326009",
       "source_name": "UN Global Marketplace",
       "status": "expired",
       "ai_policy_label": "No explicitada; revisar bases"
@@ -1003,6 +1003,6 @@
       "ai_policy_label": "No explicitada; revisar bases"
     }
   ],
-  "content_hash": "f0c31688b344568623a7c226cd508a9259448e4649fb3c48c4f8837650758549",
-  "published_at": "2026-12-28T12:05:15.353368+00:00"
+  "content_hash": "4cf2181ce2584643b392260bc32717d7f3e4e0007c571f3226224ec061d8a442",
+  "published_at": "2026-12-28T14:30:15.964916+00:00"
 }
