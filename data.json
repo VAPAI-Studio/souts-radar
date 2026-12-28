@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_scan_at": "2026-12-27T09:03:44.956588-03:00",
-  "total_in_ledger": 30,
+  "last_scan_at": "2026-12-28T09:03:40.823742-03:00",
+  "total_in_ledger": 32,
   "scoring": {
     "fit": 30,
     "profitability": 25,
@@ -70,7 +70,7 @@
       "id": "uruguay_xxi",
       "name": "Uruguay XXI",
       "url": "https://www.uruguayxxi.gub.uy/es/quienes-somos/llamados-licitaciones/",
-      "coverage": "partial",
+      "coverage": "checked",
       "access_note": "Listado comercial específico verificado, con empleos que se excluyen. El ejemplo audiovisual CTI comprobado cerró 21/06/2026; no es lead abierto."
     },
     {
@@ -138,6 +138,60 @@
     }
   ],
   "opportunities": [
+    {
+      "id": "28bd893bd3ad179341802c89",
+      "title": "Apoyo al Área de Comunicación del PNUD Argentina",
+      "buyer": "UNDP",
+      "reference": "IC 51/2026 ARG/COMUNICACION",
+      "kind": "contract",
+      "vertical": "institutional",
+      "deadline": "2027-01-08",
+      "deadline_time": "14:00",
+      "deadline_timezone": "GMT-05:00",
+      "budget_text": "No publicado en ficha pública",
+      "fit": "Producción y edición audiovisual/gráfica afín, pero la modalidad individual excluye al estudio como proveedor empresarial.",
+      "deliverables": "Apoyo de seis meses al área de comunicación en Argentina: contenidos audiovisuales/gráficos, web, redes, cobertura de eventos, métricas y archivo.",
+      "requirements_evidence": "Consultoría individual explícita. Presentación en Quantum; no se accedió a anexos ni se presume registro SOUTS o política IA.",
+      "eligibility": "ineligible",
+      "eligibility_evidence": "Ficha primaria clasifica Call for individual consultants y Plantilla genérica de Consultor Individual; excluye a SOUTS como empresa, con independencia de país beneficiario.",
+      "requirements_status": "failed",
+      "ai_policy": "unspecified",
+      "next_action": "Archivar para SOUTS por modalidad individual; reconsiderar solo si cambia oficialmente la modalidad.",
+      "verified_on": "2026-12-28",
+      "score": null,
+      "total_score": null,
+      "source_url": "https://www.ungm.org/Public/Notice/326169",
+      "source_name": "UN Global Marketplace",
+      "status": "pending",
+      "ai_policy_label": "No explicitada; revisar bases"
+    },
+    {
+      "id": "7dc7657503f6bff04d42bead",
+      "title": "National Consultancy firm for increasing visibility of Evacuation ShelterProject",
+      "buyer": "UNDP",
+      "reference": "UNDP-LAO-00775",
+      "kind": "contract",
+      "vertical": "institutional",
+      "deadline": "2027-01-04",
+      "deadline_time": "11:59",
+      "deadline_timezone": "GMT-05:00",
+      "budget_text": "No publicado en ficha pública",
+      "fit": "Documentales, piezas de visibilidad, ilustración y materiales educativos afines; carga presencial en Laos y condición de firma nacional impiden recomendar sin verificación.",
+      "deliverables": "Enero-agosto 2027 en Laos: documental inglés 90–120 segundos con subtítulos lao, video japonés de 60 segundos, rodaje/time-lapse/aéreas en dos sitios, biblioteca foto/video semanal, manual ilustrado, mapas/señalética para 12 aldeas, material de capacitación y diseño de publicaciones.",
+      "requirements_evidence": "Ficha exige visitas periódicas, productos comunitarios en lao y versiones en inglés, pruebas con usuarios, accesibilidad, consentimiento, copyright, protección de datos y entrega de editables/brutos. Anexos, experiencia, elegibilidad extranjera, registros y compatibilidad IA sin confirmar; no se puntúa.",
+      "eligibility": "conditional",
+      "eligibility_evidence": "Ficha solicita National consultancy firm, duty station Vientiane, Laos y visitas de campo a Salavan y Champasak. No hay evidencia de que empresa uruguaya sin implantación local pueda participar; requisito nacional y presencia pendientes de anexos. No se presume socio local ni registro Quantum.",
+      "requirements_status": "pending",
+      "ai_policy": "unspecified",
+      "next_action": "Revisar TDR y admisión de empresas extranjeras mediante documentación pública/autorizada; si confirma restricción nacional, archivar. Sin crear cuentas ni contactar.",
+      "verified_on": "2026-12-28",
+      "score": null,
+      "total_score": null,
+      "source_url": "https://www.ungm.org/Public/Notice/325960",
+      "source_name": "UN Global Marketplace",
+      "status": "pending",
+      "ai_policy_label": "No explicitada; revisar bases"
+    },
     {
       "id": "3cf869808f6cfc0e9d596df7",
       "title": "Call for External Collaborator – Development of Animated Training Videos on FPRWs and OSH Risk Assessment for ILO Vision Zero Fund",
@@ -949,6 +1003,6 @@
       "ai_policy_label": "No explicitada; revisar bases"
     }
   ],
-  "content_hash": "fe6d10bb9e87fc8a990441792a9040c5b5ebbf121f25ce318191a3eaa4895446",
-  "published_at": "2026-12-27T12:05:15.474523+00:00"
+  "content_hash": "f0c31688b344568623a7c226cd508a9259448e4649fb3c48c4f8837650758549",
+  "published_at": "2026-12-28T12:05:15.353368+00:00"
 }
