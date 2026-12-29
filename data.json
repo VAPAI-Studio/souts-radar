@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_scan_at": "2026-12-28T09:03:40.823742-03:00",
+  "last_scan_at": "2026-12-29T09:04:36.823612-03:00",
   "total_in_ledger": 32,
   "scoring": {
     "fit": 30,
@@ -42,7 +42,7 @@
       "id": "idb_projects",
       "name": "BID — proyectos y BEO",
       "url": "https://www.iadb.org/en/how-we-can-work-together/procurement/procurement-projects/procurement-notices",
-      "coverage": "partial",
+      "coverage": "error",
       "access_note": "Separado de BEO y compras corporativas. Dataset histórico hasta 2025 no equivale a feed vigente. Verificar acceso en cada corrida."
     },
     {
@@ -138,6 +138,33 @@
     }
   ],
   "opportunities": [
+    {
+      "id": "8a2e2dddc90e59b34c9bdb9a",
+      "title": "54_2026_AGENCIA CREATIVA ANII 2027",
+      "buyer": "ANII",
+      "reference": "54_2026",
+      "kind": "contract",
+      "vertical": "institutional",
+      "deadline": "2027-02-01",
+      "deadline_time": "14:00",
+      "deadline_timezone": "unknown",
+      "budget_text": "No publicado en ficha/tramo TDR revisado. Oferta UYU con IVA: fee mensual por diez meses; producciones complejas, pauta y terceros por separado con aprobación previa.",
+      "fit": "Guiones, videos institucionales/publicitarios, reels, animación y motion graphics sobre CTI afines. Contrato de agencia integral, no solo productora: medios, diseño, equipo y experiencia no acreditados para SOUTS. Permite productoras asociadas/terceros bajo aprobación, sin presumir alianza existente.",
+      "deliverables": "Diez meses estimados desde marzo 2027. Mensual: diez piezas gráficas, una pieza audiovisual para redes, una campaña de instrumentos, un material institucional y un apoyo de evento; además dos campañas de anexos I/II. Alcance Uruguay con posibles traslados.",
+      "requirements_evidence": "TDR primario https://adquisiciones.anii.org.uy/proceso/?pc=241&d=ANII_54_2026_TDR_AgenciaCreativa_2027_2026_12_22_08_48_46.pdf : equipo mínimo ejecutivo de cuentas, dirección creativa, redacción y diseño senior; CV/horas, tres audiovisuales y tres piezas/campañas digitales de últimos tres años y respuesta a dos briefs. Pago con reporte y DGI/BPS vigentes. Extracción truncada, anexos/derechos/IA pendientes. Económica separada con clave. Sin puntaje por filtros pendientes.",
+      "eligibility": "conditional",
+      "eligibility_evidence": "TDR sección 4 exige agencia instalada en Uruguay, tres años de experiencia, DGI/BPS vigentes, antecedentes y sin conflicto. Excluye unipersonales, consultores individuales y equipos de consultores. Naturaleza jurídica, certificados y experiencia de SOUTS no confirmados. No se presume RUPE finalizado ni se identifica como exigido en tramo leído.",
+      "requirements_status": "pending",
+      "ai_policy": "unspecified",
+      "next_action": "Completar anexos y respuesta del 28/12; verificar naturaleza jurídica, tres años, portfolio, equipo y DGI/BPS con Yves antes de decidir. Evaluar rol de productora en servicios separados sin contactar ni postular automáticamente.",
+      "verified_on": "2026-12-29",
+      "score": null,
+      "total_score": null,
+      "source_url": "https://adquisiciones.anii.org.uy/proceso/?pc=241",
+      "source_name": "ANII — Compras",
+      "status": "pending",
+      "ai_policy_label": "No explicitada; revisar bases"
+    },
     {
       "id": "28bd893bd3ad179341802c89",
       "title": "Apoyo al Área de Comunicación del PNUD Argentina",
@@ -324,33 +351,6 @@
       "total_score": null,
       "source_url": "https://www.ungm.org/Public/Notice/324336",
       "source_name": "UN Global Marketplace",
-      "status": "pending",
-      "ai_policy_label": "No explicitada; revisar bases"
-    },
-    {
-      "id": "8a2e2dddc90e59b34c9bdb9a",
-      "title": "54_2026_AGENCIA CREATIVA ANII 2027",
-      "buyer": "ANII",
-      "reference": "54_2026",
-      "kind": "contract",
-      "vertical": "advertising",
-      "deadline": "2027-02-01",
-      "deadline_time": "14:00",
-      "deadline_timezone": "unknown",
-      "budget_text": "No publicado. Fee mensual por diez meses; producciones audiovisuales de mayor complejidad, pauta y terceros se presupuestan por separado con aprobación previa de ANII (TDR5.2). Cotización en pesos uruguayos, IVA discriminado.",
-      "fit": "Incluye videos institucionales/publicitarios, animación y motion graphics para comunicación de ciencia e innovación. Encaje audiovisual concreto, pero el contrato es de agencia integral, no solo productora. TDR permite productoras especializadas con aprobación previa; no acredita que SOUTS pueda cubrir el equipo integral requerido.",
-      "deliverables": "TDR3: asesoría estratégica, creatividad, diseño y contenidos, apoyo audiovisual y guiones, medios, campañas digitales, eventos e informes. Estimación mensual: diez piezas gráficas, una pieza audiovisual de redes, una campaña de instrumentos, un material institucional y un apoyo a eventos. Diez meses, inicio estimado 01/03/2027; reuniones presenciales o virtuales y posibles actividades en Montevideo/interior. Producciones mayores separadas del fee.",
-      "requirements_evidence": "Fuente TDR: https://adquisiciones.anii.org.uy/proceso/?pc=241&d=ANII_54_2026_TDR_AgenciaCreativa_2027_2026_12_22_08_48_46.pdf . Secciones4-5: mínimo tres años, campañas integrales, ejecutivo de cuentas, dirección creativa, redacción, diseño senior, aliados de medios; portfolio de tres piezas audiovisuales y tres piezas/campañas digitales de los últimos tres años, CV y dedicaciones. Sección10: técnica firmada sin precios y económica separada protegida con clave, documentos hasta 25MB. Sección14: propiedad de piezas contratadas para ANII y garantía de originalidad, derechos de imagen, música y sonidos; sin cláusula IA explícita identificada. Cumplimiento documental y capacidad de SOUTS pendientes, sin puntaje. No se reproducen briefs de anexos por confidencialidad indicada en sección14.",
-      "eligibility": "conditional",
-      "eligibility_evidence": "TDR secciones 4 y 4.1: agencia instalada en territorio uruguayo; al día con DGI/BPS, antecedentes fehacientes y sin conflicto de interés. Excluye empresas unipersonales, consultores individuales y equipos de consultores. Uruguay admitido explícitamente; naturaleza jurídica, certificados y antecedentes de SOUTS no confirmados. No se afirma RUPE completado ni exigido por este TDR.",
-      "requirements_status": "pending",
-      "ai_policy": "unspecified",
-      "next_action": "Validar internamente naturaleza jurídica no unipersonal, tres años de experiencia, portfolio y equipo mínimo antes de invertir en propuesta. Considerar rol de productora especializada previsto en TDR3, sin presumir socio ni contactar agencias. Revisar eventuales aclaraciones antes del 15/01/2027 14:00; cualquier consulta o presentación requiere autorización.",
-      "verified_on": "2026-12-24",
-      "score": null,
-      "total_score": null,
-      "source_url": "https://adquisiciones.anii.org.uy/proceso/?pc=241",
-      "source_name": "ANII — Compras",
       "status": "pending",
       "ai_policy_label": "No explicitada; revisar bases"
     },
@@ -1003,6 +1003,6 @@
       "ai_policy_label": "No explicitada; revisar bases"
     }
   ],
-  "content_hash": "4cf2181ce2584643b392260bc32717d7f3e4e0007c571f3226224ec061d8a442",
-  "published_at": "2026-12-28T14:30:15.964916+00:00"
+  "content_hash": "233f97765d2eea82b57c2ca8a633dc3df00c0e2c7cab5e641ee12f1248c6a42c",
+  "published_at": "2026-12-29T12:05:15.953940+00:00"
 }
