@@ -274,33 +274,6 @@
       "ai_policy_label": "No explicitada; revisar bases"
     },
     {
-      "id": "563f6c22cfc2ea39f1d92b49",
-      "title": "RFQ Co-Hanoi KORP Production of three animated videos based on career guidance booklets under the ILO–Korea Youth Employment Project",
-      "buyer": "ILO",
-      "reference": "rfx_15294_ROAP",
-      "kind": "contract",
-      "vertical": "animation",
-      "deadline": "2026-12-30",
-      "deadline_time": "11:00",
-      "deadline_timezone": "GMT+01:00",
-      "budget_text": "No publicado en ficha pública",
-      "fit": "Tres videos animados educativos de orientación laboral, entregable afín; idiomas y capacidad efectiva pendientes.",
-      "deliverables": "Tres videos animados basados en manuales de orientación profesional del proyecto ILO–Korea Youth Employment, Viet Nam.",
-      "requirements_evidence": "Oferta mediante ILO e-Sourcing/Jaggaer, aceptación de condiciones Annex IV y todos los componentes antes del cierre; anexos técnicos no recuperados, solo enlaces a guías públicas. No se confirma compatibilidad IA por ausencia de mención en la ficha.",
-      "eligibility": "unknown",
-      "eligibility_evidence": "Ficha invita empresas calificadas; Viet Nam beneficiario no confirma admisión uruguaya. Registro Basic y plataforma OIT; registros SOUTS y anexos técnicos pendientes de verificar.",
-      "requirements_status": "pending",
-      "ai_policy": "unspecified",
-      "next_action": "Obtener anexos técnicos por vía autorizada y verificar países, experiencia, idiomas, derechos y política IA; no puntuar ni presentar.",
-      "verified_on": "2026-12-26",
-      "score": null,
-      "total_score": null,
-      "source_url": "https://www.ungm.org/Public/Notice/325604",
-      "source_name": "UN Global Marketplace",
-      "status": "pending",
-      "ai_policy_label": "No explicitada; revisar bases"
-    },
-    {
       "id": "5c3a75f9a59c4d9bf78d66ab",
       "title": "Communication and Awareness Consultancy Services (Firms Selection)",
       "buyer": "Local Government Engineering Department",
@@ -405,6 +378,33 @@
       "total_score": null,
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484382",
       "source_name": "Banco Mundial — Business Opportunities",
+      "status": "expired",
+      "ai_policy_label": "No explicitada; revisar bases"
+    },
+    {
+      "id": "563f6c22cfc2ea39f1d92b49",
+      "title": "RFQ Co-Hanoi KORP Production of three animated videos based on career guidance booklets under the ILO–Korea Youth Employment Project",
+      "buyer": "ILO",
+      "reference": "rfx_15294_ROAP",
+      "kind": "contract",
+      "vertical": "animation",
+      "deadline": "2026-12-30",
+      "deadline_time": "11:00",
+      "deadline_timezone": "GMT+01:00",
+      "budget_text": "No publicado en ficha pública",
+      "fit": "Tres videos animados educativos de orientación laboral, entregable afín; idiomas y capacidad efectiva pendientes.",
+      "deliverables": "Tres videos animados basados en manuales de orientación profesional del proyecto ILO–Korea Youth Employment, Viet Nam.",
+      "requirements_evidence": "Oferta mediante ILO e-Sourcing/Jaggaer, aceptación de condiciones Annex IV y todos los componentes antes del cierre; anexos técnicos no recuperados, solo enlaces a guías públicas. No se confirma compatibilidad IA por ausencia de mención en la ficha.",
+      "eligibility": "unknown",
+      "eligibility_evidence": "Ficha invita empresas calificadas; Viet Nam beneficiario no confirma admisión uruguaya. Registro Basic y plataforma OIT; registros SOUTS y anexos técnicos pendientes de verificar.",
+      "requirements_status": "pending",
+      "ai_policy": "unspecified",
+      "next_action": "Obtener anexos técnicos por vía autorizada y verificar países, experiencia, idiomas, derechos y política IA; no puntuar ni presentar.",
+      "verified_on": "2026-12-26",
+      "score": null,
+      "total_score": null,
+      "source_url": "https://www.ungm.org/Public/Notice/325604",
+      "source_name": "UN Global Marketplace",
       "status": "expired",
       "ai_policy_label": "No explicitada; revisar bases"
     },
@@ -1003,6 +1003,6 @@
       "ai_policy_label": "No explicitada; revisar bases"
     }
   ],
-  "content_hash": "c27ebf6cc933fe21564927fb4eab36b8511877eccc43231bcc56af023b6c1b91",
-  "published_at": "2026-12-30T07:00:15.390639+00:00"
+  "content_hash": "84e18af4d122bf1598c19c3dde78ace8caabdae6facd6119263079323e79159c",
+  "published_at": "2026-12-30T10:00:15.339974+00:00"
 }
