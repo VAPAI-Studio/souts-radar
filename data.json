@@ -355,33 +355,6 @@
       "ai_policy_label": "No explicitada; revisar bases"
     },
     {
-      "id": "46a86a7c7c52720b045e5cd4",
-      "title": "Request for Quotation for Production of a Flagship Documentary and Integrated Multimedia Communications Package for the Africa Green Industrialization Initiative (AGII)",
-      "buyer": "UNOPS",
-      "reference": "RFQ/2026/65793",
-      "kind": "contract",
-      "vertical": "institutional",
-      "deadline": "2026-12-30",
-      "deadline_time": "07:00",
-      "deadline_timezone": "GMT+00:00",
-      "budget_text": "No publicado en ficha/anexos revisados; propuesta financiera detallada requerida.",
-      "fit": "Documental institucional, motion graphics y multimedia afines al entregable audiovisual. Rodaje auténtico en ocho países, experiencia y equipo no confirmados para SOUTS; no prometer capacidad continental.",
-      "deliverables": "Ocho meses: rodaje4K en Benín, Egipto, Etiopía, Ghana, Mauritania, Marruecos, Zambia y Zimbabwe; documental45–50min, cuatro cortos8–15min,20 videos sociales,10 entrevistas destacadas,30 fotos, trailer y lanzamiento; subtítulos inglés/francés/árabe/portugués, brutos y editables.",
-      "requirements_evidence": "Sección II https://www.ungm.org/Public/Notice/DownloadDocument?noticeId=324882&documentId=2156817 leída: licencia pertinente, mínimo5años experiencia institucional, documental largo y logística multinacional; seis roles con títulos/certificaciones y3–7años experiencia; dos referencias, permisos, consentimiento, seguros y derechos al comitente. Sección I https://www.ungm.org/Public/Notice/DownloadDocument?noticeId=324882&documentId=2156816 leída; Tender Particulars pendientes. Ningún requisito de SOUTS acreditado. IA no mencionada en documentos revisados, política final pendiente.",
-      "eligibility": "conditional",
-      "eligibility_evidence": "Sección I art3 permite entidades legales de cualquier nacionalidad salvo excepciones en Tender Particulars, pendientes de acceso. UNGM exige registro UNOPS/eSourcing, estado SOUTS no confirmado. Asociaciones permitidas, sin socios ni capacidad local confirmados.",
-      "requirements_status": "pending",
-      "ai_policy": "unspecified",
-      "next_action": "Revisar aclaraciones23/12 y Tender Particulars mediante acceso autorizado; contrastar experiencia, seis roles, portfolio, seguros y logística antes de decidir. No registrar ni presentar sin permiso.",
-      "verified_on": "2026-12-22",
-      "score": null,
-      "total_score": null,
-      "source_url": "https://www.ungm.org/Public/Notice/324882",
-      "source_name": "UN Global Marketplace",
-      "status": "pending",
-      "ai_policy_label": "No explicitada; revisar bases"
-    },
-    {
       "id": "f92a06b0598c5e11748531c5",
       "title": "RE-ADVERTISEMENT Production of a documentary showcasing the journey of Community Health Workers from training to service delivery in Zimbabwe",
       "buyer": "UNICEF",
@@ -432,6 +405,33 @@
       "total_score": null,
       "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484382",
       "source_name": "Banco Mundial — Business Opportunities",
+      "status": "expired",
+      "ai_policy_label": "No explicitada; revisar bases"
+    },
+    {
+      "id": "46a86a7c7c52720b045e5cd4",
+      "title": "Request for Quotation for Production of a Flagship Documentary and Integrated Multimedia Communications Package for the Africa Green Industrialization Initiative (AGII)",
+      "buyer": "UNOPS",
+      "reference": "RFQ/2026/65793",
+      "kind": "contract",
+      "vertical": "institutional",
+      "deadline": "2026-12-30",
+      "deadline_time": "07:00",
+      "deadline_timezone": "GMT+00:00",
+      "budget_text": "No publicado en ficha/anexos revisados; propuesta financiera detallada requerida.",
+      "fit": "Documental institucional, motion graphics y multimedia afines al entregable audiovisual. Rodaje auténtico en ocho países, experiencia y equipo no confirmados para SOUTS; no prometer capacidad continental.",
+      "deliverables": "Ocho meses: rodaje4K en Benín, Egipto, Etiopía, Ghana, Mauritania, Marruecos, Zambia y Zimbabwe; documental45–50min, cuatro cortos8–15min,20 videos sociales,10 entrevistas destacadas,30 fotos, trailer y lanzamiento; subtítulos inglés/francés/árabe/portugués, brutos y editables.",
+      "requirements_evidence": "Sección II https://www.ungm.org/Public/Notice/DownloadDocument?noticeId=324882&documentId=2156817 leída: licencia pertinente, mínimo5años experiencia institucional, documental largo y logística multinacional; seis roles con títulos/certificaciones y3–7años experiencia; dos referencias, permisos, consentimiento, seguros y derechos al comitente. Sección I https://www.ungm.org/Public/Notice/DownloadDocument?noticeId=324882&documentId=2156816 leída; Tender Particulars pendientes. Ningún requisito de SOUTS acreditado. IA no mencionada en documentos revisados, política final pendiente.",
+      "eligibility": "conditional",
+      "eligibility_evidence": "Sección I art3 permite entidades legales de cualquier nacionalidad salvo excepciones en Tender Particulars, pendientes de acceso. UNGM exige registro UNOPS/eSourcing, estado SOUTS no confirmado. Asociaciones permitidas, sin socios ni capacidad local confirmados.",
+      "requirements_status": "pending",
+      "ai_policy": "unspecified",
+      "next_action": "Revisar aclaraciones23/12 y Tender Particulars mediante acceso autorizado; contrastar experiencia, seis roles, portfolio, seguros y logística antes de decidir. No registrar ni presentar sin permiso.",
+      "verified_on": "2026-12-22",
+      "score": null,
+      "total_score": null,
+      "source_url": "https://www.ungm.org/Public/Notice/324882",
+      "source_name": "UN Global Marketplace",
       "status": "expired",
       "ai_policy_label": "No explicitada; revisar bases"
     },
@@ -1003,6 +1003,6 @@
       "ai_policy_label": "No explicitada; revisar bases"
     }
   ],
-  "content_hash": "233f97765d2eea82b57c2ca8a633dc3df00c0e2c7cab5e641ee12f1248c6a42c",
-  "published_at": "2026-12-29T12:05:15.953940+00:00"
+  "content_hash": "c27ebf6cc933fe21564927fb4eab36b8511877eccc43231bcc56af023b6c1b91",
+  "published_at": "2026-12-30T07:00:15.390639+00:00"
 }
