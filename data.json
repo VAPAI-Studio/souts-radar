@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_scan_at": "2026-12-30T09:04:21.834162-03:00",
-  "total_in_ledger": 33,
+  "last_scan_at": "2026-12-31T09:04:07.969566-03:00",
+  "total_in_ledger": 34,
   "scoring": {
     "fit": 30,
     "profitability": 25,
@@ -138,6 +138,33 @@
     }
   ],
   "opportunities": [
+    {
+      "id": "eccf1ef4f0cffd0b5fb74f95",
+      "title": "Request for Quotation (RFQ) to establish Blanket Purchase Agreement (BPA) for Communication Services ( Photography and Videography Services) in Sierra Leone",
+      "buyer": "UNOPS",
+      "reference": "RFQ/2026/65082",
+      "kind": "contract",
+      "vertical": "institutional",
+      "deadline": "2027-01-06",
+      "deadline_time": "11:00",
+      "deadline_timezone": "UTC+00:00",
+      "budget_text": "Sin presupuesto indicativo. Techo acumulado BPA USD 249,999, no facturación garantizada; 12 meses iniciales y posible extensión de 12 si no se alcanza techo.",
+      "fit": "Foto, entrevistas y edición institucional encajan por entregable; ejecución presencial Sierra Leona, prensa y socio local son barreras no resueltas.",
+      "deliverables": "Aclaraciones: 270 fotos, 20 entrevistas en video con cortes breves y 8 artículos de prensa durante 2027; campo y eventos en Freetown y distritos a definir.",
+      "requirements_evidence": "UNGM Basic y registro UNOPS; habilitación local o socio. Aclaración refiere tres contratos en últimos tres años, contrato ONU/organización internacional y portfolio regional; cámara con grabación redundante, logística propia y permisos de dron antes de uso. Anexos completos y cumplimiento pendientes.",
+      "eligibility": "conditional",
+      "eligibility_evidence": "Aclaración oficial 29/12 acepta joint venture o consorcio internacional con socio registrado Sierra Leona; criterios técnicos colectivos y elegibilidad individual. No hay socio local ni registro UNOPS/UNGM confirmados para SOUTS.",
+      "requirements_status": "pending",
+      "ai_policy": "unspecified",
+      "next_action": "Revisar anexos y formularios revisados con acceso autorizado; validar socio local, experiencia y política IA antes de evaluar. No contactar ni registrar automáticamente.",
+      "verified_on": "2026-12-31",
+      "score": null,
+      "total_score": null,
+      "source_url": "https://www.ungm.org/Public/Notice/324336",
+      "source_name": "UN Global Marketplace",
+      "status": "pending",
+      "ai_policy_label": "No explicitada; revisar bases"
+    },
     {
       "id": "3cf869808f6cfc0e9d596df7",
       "title": "Call for External Collaborator – Development of Animated Training Videos on FPRWs and OSH Risk Assessment for ILO Vision Zero Fund",
@@ -1030,6 +1057,6 @@
       "ai_policy_label": "No explicitada; revisar bases"
     }
   ],
-  "content_hash": "4e6730afa5fc344bff2e4302b966dd2bb713d9827a3876877f87e7f88bfe4c09",
-  "published_at": "2026-12-31T08:00:15.343821+00:00"
+  "content_hash": "87e1841e28d3e1e8e145102d133b9dfbc3d7af0d69d6ca37ac3e9f261b22936e",
+  "published_at": "2026-12-31T12:05:15.616670+00:00"
 }
