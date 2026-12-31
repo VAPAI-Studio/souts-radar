@@ -301,33 +301,6 @@
       "ai_policy_label": "No explicitada; revisar bases"
     },
     {
-      "id": "5c3a75f9a59c4d9bf78d66ab",
-      "title": "Communication and Awareness Consultancy Services (Firms Selection)",
-      "buyer": "Local Government Engineering Department",
-      "reference": "BSTRONG/LGED/S-03",
-      "kind": "contract",
-      "vertical": "institutional",
-      "deadline": "2026-12-30",
-      "deadline_time": null,
-      "deadline_timezone": "unknown",
-      "budget_text": "No publicado",
-      "fit": "Comunicación institucional y materiales multicanal sobre desastres y violencia de género. Encaje audiovisual parcial: consultoría integral incluye investigación, encuestas, participación comunitaria y coordinación en Bangladesh, capacidades no confirmadas para SOUTS.",
-      "deliverables": "Estrategia y plan de comunicación; materiales multicanal; encuestas de opinión y evaluación; documentación de resultados; consultas comunitarias y protocolos de coordinación. Duración tentativa 24 meses, inicio previsto 01/06/2027, Bangladesh.",
-      "requirements_evidence": "Shortlisting: trayectoria de firma, trabajos similares de tamaño/complejidad comparables, experiencia en proyectos financiados por socios de desarrollo, personal y logística. Requiere registro, brochure y detalle de contratos, valores, meses-persona, clientes y fechas. QCBS; asociaciones hasta tres firmas, experiencia de subconsultores no se computa para preselección. EOI por email, presencial o correo. TDR externo no recuperado; política IA no especificada en aviso, no confirmada compatible.",
-      "eligibility": "conditional",
-      "eligibility_evidence": "Aviso solicita documentos de incorporación/registro del país de la firma y permite asociación de hasta tres firmas; esto no acredita por sí solo admisión definitiva de empresa uruguaya. Experiencia comparable, proyectos financiados por cooperación, personal y logística de SOUTS no acreditados; TDR del ejecutor pendientes.",
-      "requirements_status": "pending",
-      "ai_policy": "unspecified",
-      "next_action": "Mantener bloqueado sin puntaje. Localizar TDR público en LGED y aclaración de la hora de cierre; verificar alcance audiovisual real, elegibilidad extranjera, experiencia, despliegue local y derechos/IA antes de considerar esfuerzo comercial. No contactar ni comprometer socios.",
-      "verified_on": "2026-12-26",
-      "score": null,
-      "total_score": null,
-      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485164",
-      "source_name": "Banco Mundial — Business Opportunities",
-      "status": "pending",
-      "ai_policy_label": "No explicitada; revisar bases"
-    },
-    {
       "id": "386090dfea24b37ed6cf2b5e",
       "title": "Request for Quotation (RFQ) to establish Blanket Purchase Agreement (BPA) for Communication Services ( Photography and Videography Services) in Sierra Leone",
       "buyer": "UNOPS",
@@ -432,6 +405,33 @@
       "total_score": null,
       "source_url": "https://www.ungm.org/Public/Notice/325604",
       "source_name": "UN Global Marketplace",
+      "status": "expired",
+      "ai_policy_label": "No explicitada; revisar bases"
+    },
+    {
+      "id": "5c3a75f9a59c4d9bf78d66ab",
+      "title": "Communication and Awareness Consultancy Services (Firms Selection)",
+      "buyer": "Local Government Engineering Department",
+      "reference": "BSTRONG/LGED/S-03",
+      "kind": "contract",
+      "vertical": "institutional",
+      "deadline": "2026-12-30",
+      "deadline_time": null,
+      "deadline_timezone": "unknown",
+      "budget_text": "No publicado",
+      "fit": "Comunicación institucional y materiales multicanal sobre desastres y violencia de género. Encaje audiovisual parcial: consultoría integral incluye investigación, encuestas, participación comunitaria y coordinación en Bangladesh, capacidades no confirmadas para SOUTS.",
+      "deliverables": "Estrategia y plan de comunicación; materiales multicanal; encuestas de opinión y evaluación; documentación de resultados; consultas comunitarias y protocolos de coordinación. Duración tentativa 24 meses, inicio previsto 01/06/2027, Bangladesh.",
+      "requirements_evidence": "Shortlisting: trayectoria de firma, trabajos similares de tamaño/complejidad comparables, experiencia en proyectos financiados por socios de desarrollo, personal y logística. Requiere registro, brochure y detalle de contratos, valores, meses-persona, clientes y fechas. QCBS; asociaciones hasta tres firmas, experiencia de subconsultores no se computa para preselección. EOI por email, presencial o correo. TDR externo no recuperado; política IA no especificada en aviso, no confirmada compatible.",
+      "eligibility": "conditional",
+      "eligibility_evidence": "Aviso solicita documentos de incorporación/registro del país de la firma y permite asociación de hasta tres firmas; esto no acredita por sí solo admisión definitiva de empresa uruguaya. Experiencia comparable, proyectos financiados por cooperación, personal y logística de SOUTS no acreditados; TDR del ejecutor pendientes.",
+      "requirements_status": "pending",
+      "ai_policy": "unspecified",
+      "next_action": "Mantener bloqueado sin puntaje. Localizar TDR público en LGED y aclaración de la hora de cierre; verificar alcance audiovisual real, elegibilidad extranjera, experiencia, despliegue local y derechos/IA antes de considerar esfuerzo comercial. No contactar ni comprometer socios.",
+      "verified_on": "2026-12-26",
+      "score": null,
+      "total_score": null,
+      "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485164",
+      "source_name": "Banco Mundial — Business Opportunities",
       "status": "expired",
       "ai_policy_label": "No explicitada; revisar bases"
     },
@@ -1030,6 +1030,6 @@
       "ai_policy_label": "No explicitada; revisar bases"
     }
   ],
-  "content_hash": "515a2116ed6d1e63afd72af7c062e8216180755182d7db3d4ba5cbcbacc72643",
-  "published_at": "2026-12-30T12:05:15.428043+00:00"
+  "content_hash": "71f3f268dd2568e5b41156d52bf57d65488f2e30d94318c963e74bcf202ba1c5",
+  "published_at": "2026-12-31T03:00:15.461331+00:00"
 }
