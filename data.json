@@ -328,33 +328,6 @@
       "ai_policy_label": "No explicitada; revisar bases"
     },
     {
-      "id": "f92a06b0598c5e11748531c5",
-      "title": "RE-ADVERTISEMENT Production of a documentary showcasing the journey of Community Health Workers from training to service delivery in Zimbabwe",
-      "buyer": "UNICEF",
-      "reference": "LRFP 2026-9207797",
-      "kind": "contract",
-      "vertical": "institutional",
-      "deadline": "2026-12-31",
-      "deadline_time": "10:00",
-      "deadline_timezone": "Africa/Harare",
-      "budget_text": "No publicado en ficha, RFP o TDR revisados",
-      "fit": "Producción documental institucional y divulgación de salud afines al entregable SOUTS; rodaje Zimbabwe, ndebele, experiencia acreditable y calendario impiden recomendación automática.",
-      "deliverables": "Documental final3 minutos,4 reels de30–60 segundos y25 fotografías; concepto, preproducción, borradores, al menos2 rondas revisión. Sigue4 trabajadores comunitarios; rodaje en Gwanda y Umguza. Duración nominal1 mes con fechas antiguas inconsistentes.",
-      "requirements_evidence": "TDR2158993 íntegro: rodaje Gwanda/Umguza, entrevistas en ndebele cuando corresponda y subtítulos en inglés; mínimo5 años de documental, experiencia con agencias ONU/donantes/ONG/gobierno y producciones multilocalización; equipos, viajes, seguros, consentimiento y safeguarding. Documentación PSEA y miembros certificados figura en evaluación, cumplimiento no confirmado. RFP exige propuesta inglés, técnica y financiera separadas y validez120 días. TDR mantiene ejecución20/10–30/11/2026 y fin30/11 anteriores al cierre readvertised: cronograma actualizado pendiente; plazo consultas18/12 10:00 Harare ya vencido. Política IA no identificada en TDR; RFP largo revisado parcialmente.",
-      "eligibility": "conditional",
-      "eligibility_evidence": "RFP admite empresas y consorcios sujetos a declaraciones; no se encontró restricción nacional en las secciones revisadas, pero eso no confirma admisión uruguaya. Rodaje obligatorio en Zimbabwe, cinco años de experiencia documental y experiencia institucional no acreditadas para SOUTS; registro UNGM no confirmado.",
-      "requirements_status": "pending",
-      "ai_policy": "unspecified",
-      "next_action": "Verificar públicamente adenda con calendario actualizado y completar revisión de condiciones; solo evaluar con experiencia/logística/idioma/registros comprobados. No contactar ni preparar envío.",
-      "verified_on": "2026-12-19",
-      "score": null,
-      "total_score": null,
-      "source_url": "https://ungm.org/Public/Notice/325238",
-      "source_name": "UN Global Marketplace",
-      "status": "pending",
-      "ai_policy_label": "No explicitada; revisar bases"
-    },
-    {
       "id": "72a9587c941fe7cddd4a9017",
       "title": "Hiring of Media Communication Firm",
       "buyer": "Sindh Social Protection Authority, Social Protection Department, Government of Sindh",
@@ -566,6 +539,33 @@
       "score": null,
       "total_score": null,
       "source_url": "https://www.ungm.org/Public/Notice/326009",
+      "source_name": "UN Global Marketplace",
+      "status": "expired",
+      "ai_policy_label": "No explicitada; revisar bases"
+    },
+    {
+      "id": "f92a06b0598c5e11748531c5",
+      "title": "RE-ADVERTISEMENT Production of a documentary showcasing the journey of Community Health Workers from training to service delivery in Zimbabwe",
+      "buyer": "UNICEF",
+      "reference": "LRFP 2026-9207797",
+      "kind": "contract",
+      "vertical": "institutional",
+      "deadline": "2026-12-31",
+      "deadline_time": "10:00",
+      "deadline_timezone": "Africa/Harare",
+      "budget_text": "No publicado en ficha, RFP o TDR revisados",
+      "fit": "Producción documental institucional y divulgación de salud afines al entregable SOUTS; rodaje Zimbabwe, ndebele, experiencia acreditable y calendario impiden recomendación automática.",
+      "deliverables": "Documental final3 minutos,4 reels de30–60 segundos y25 fotografías; concepto, preproducción, borradores, al menos2 rondas revisión. Sigue4 trabajadores comunitarios; rodaje en Gwanda y Umguza. Duración nominal1 mes con fechas antiguas inconsistentes.",
+      "requirements_evidence": "TDR2158993 íntegro: rodaje Gwanda/Umguza, entrevistas en ndebele cuando corresponda y subtítulos en inglés; mínimo5 años de documental, experiencia con agencias ONU/donantes/ONG/gobierno y producciones multilocalización; equipos, viajes, seguros, consentimiento y safeguarding. Documentación PSEA y miembros certificados figura en evaluación, cumplimiento no confirmado. RFP exige propuesta inglés, técnica y financiera separadas y validez120 días. TDR mantiene ejecución20/10–30/11/2026 y fin30/11 anteriores al cierre readvertised: cronograma actualizado pendiente; plazo consultas18/12 10:00 Harare ya vencido. Política IA no identificada en TDR; RFP largo revisado parcialmente.",
+      "eligibility": "conditional",
+      "eligibility_evidence": "RFP admite empresas y consorcios sujetos a declaraciones; no se encontró restricción nacional en las secciones revisadas, pero eso no confirma admisión uruguaya. Rodaje obligatorio en Zimbabwe, cinco años de experiencia documental y experiencia institucional no acreditadas para SOUTS; registro UNGM no confirmado.",
+      "requirements_status": "pending",
+      "ai_policy": "unspecified",
+      "next_action": "Verificar públicamente adenda con calendario actualizado y completar revisión de condiciones; solo evaluar con experiencia/logística/idioma/registros comprobados. No contactar ni preparar envío.",
+      "verified_on": "2026-12-19",
+      "score": null,
+      "total_score": null,
+      "source_url": "https://ungm.org/Public/Notice/325238",
       "source_name": "UN Global Marketplace",
       "status": "expired",
       "ai_policy_label": "No explicitada; revisar bases"
@@ -1030,6 +1030,6 @@
       "ai_policy_label": "No explicitada; revisar bases"
     }
   ],
-  "content_hash": "71f3f268dd2568e5b41156d52bf57d65488f2e30d94318c963e74bcf202ba1c5",
-  "published_at": "2026-12-31T03:00:15.461331+00:00"
+  "content_hash": "4e6730afa5fc344bff2e4302b966dd2bb713d9827a3876877f87e7f88bfe4c09",
+  "published_at": "2026-12-31T08:00:15.343821+00:00"
 }
