@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_scan_at": "2026-12-31T09:04:07.969566-03:00",
-  "total_in_ledger": 34,
+  "last_scan_at": "2027-01-01T09:03:29.175563-03:00",
+  "total_in_ledger": 35,
   "scoring": {
     "fit": 30,
     "profitability": 25,
@@ -70,7 +70,7 @@
       "id": "uruguay_xxi",
       "name": "Uruguay XXI",
       "url": "https://www.uruguayxxi.gub.uy/es/quienes-somos/llamados-licitaciones/",
-      "coverage": "checked",
+      "coverage": "partial",
       "access_note": "Listado comercial específico verificado, con empleos que se excluyen. El ejemplo audiovisual CTI comprobado cerró 21/06/2026; no es lead abierto."
     },
     {
@@ -138,6 +138,33 @@
     }
   ],
   "opportunities": [
+    {
+      "id": "3203c7f38e6aff60c84fb0b3",
+      "title": "Technical and Logistical Support for the Philippine-Pacific Initiative on Motivational Interviewing and Healthy Hearts Learning Visit",
+      "buyer": "WHO",
+      "reference": "WPRO/DAF/SAO/SUP/P/0009905",
+      "kind": "contract",
+      "vertical": "education",
+      "deadline": "2027-01-11",
+      "deadline_time": "17:00",
+      "deadline_timezone": "UTC+08:00",
+      "budget_text": "No publicado en la ficha recuperada",
+      "fit": "Diez videos educativos con guion, rodaje y edición son afines al entregable audiovisual; el contrato integral exige además especialidad clínica, formación y logística presencial en Filipinas no confirmadas. No es compra autónoma de videos.",
+      "deliverables": "Currículo y módulos de entrevista motivacional, Training of Trainers, webinar y mentoría; viajes, alojamiento, sede, coordinación y reportes; guion, filmación, edición y difusión online de diez videos. Actividad Iloilo City del 21 al 25 de junio de 2027.",
+      "requirements_evidence": "UNGM Basic y presentación por WHO In-Tend; propuestas técnica y financiera separadas. Soporte técnico, logístico y operativo para personal de salud de Filipinas, Micronesia e Islas Marshall. Anexos pendientes; no hay evidencia de cumplimiento SOUTS ni política IA específica en ficha.",
+      "eligibility": "unknown",
+      "eligibility_evidence": "Ficha exige organización calificada y UNGM Basic; país beneficiario Filipinas no demuestra admisión de proveedor uruguayo. Anexos RFP y formularios no revisados, registro SOUTS y capacidad de ejecución local no confirmados.",
+      "requirements_status": "pending",
+      "ai_policy": "unspecified",
+      "next_action": "Revisar RFP_Tech Sup_Phil-Pacific_Rev1.pdf y Returnable Forms.docx antes de dedicar tiempo comercial; verificar admisión de empresa uruguaya, requisitos técnicos clínicos, ejecución local y posibilidad contractual de componente audiovisual separado. No contactar ni registrarse sin autorización.",
+      "verified_on": "2027-01-01",
+      "score": null,
+      "total_score": null,
+      "source_url": "https://ungm.org/Public/Notice/326239",
+      "source_name": "UN Global Marketplace",
+      "status": "pending",
+      "ai_policy_label": "No explicitada; revisar bases"
+    },
     {
       "id": "eccf1ef4f0cffd0b5fb74f95",
       "title": "Request for Quotation (RFQ) to establish Blanket Purchase Agreement (BPA) for Communication Services ( Photography and Videography Services) in Sierra Leone",
@@ -1057,6 +1084,6 @@
       "ai_policy_label": "No explicitada; revisar bases"
     }
   ],
-  "content_hash": "87e1841e28d3e1e8e145102d133b9dfbc3d7af0d69d6ca37ac3e9f261b22936e",
-  "published_at": "2026-12-31T12:05:15.616670+00:00"
+  "content_hash": "492b806e7638bb29e4beca646e64a4c92f17dbba95e7e7daf41bdbebdfb79fb9",
+  "published_at": "2027-01-01T12:05:15.381393+00:00"
 }
